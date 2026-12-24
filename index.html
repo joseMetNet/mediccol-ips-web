@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mediccol IPS · Salud mental y adicciones</title>
+<meta name="claude:search" content="Página web de Mediccol IPS, institución de salud mental y adicciones con sedes en Manizales y Armenia. Presenta el Programa Ambulatorio, Hospital Día, el Programa SANA y el modelo de atención SMATH, con preguntas frecuentes, sedes y un formulario que abre WhatsApp para agendar una valoración. Diseño cálido en fucsia y cian con fotos del equipo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Urbanist:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FFF8F4,#17151A);--card:light-dark(#fff,#221F26);--ink:light-dark(#2A2A30,#F3EEF1);--soft:light-dark(#55555E,#C9C3CC);--line:light-dark(#F0DCE5,#3A3440);
+--fu:light-dark(#B0105F,#F06AAE);--fu2:#EB268F;--ci:#32BCE1;--ciD:light-dark(#0A6E90,#7FD6F0);--rosa:light-dark(#FDE3EF,#3A1E2D);--celeste:light-dark(#DDF3FB,#16313B);--dark:#2A2A30}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Open Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.h{font-family:Urbanist,'Open Sans',sans-serif;letter-spacing:-.02em;margin:0}
+a{color:var(--fu)}
+img{display:block;max-width:100%}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.kick{font-size:14px;font-weight:700;color:var(--fu);margin:0 0 12px}
+.lead{font-size:17px;color:var(--soft);max-width:620px}
+h2{font-size:clamp(34px,4.4vw,50px);line-height:1.06;font-weight:800}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.p{background:var(--fu);color:#fff;box-shadow:0 12px 26px rgba(176,16,95,.25)}
+.btn.d{background:var(--dark);color:#fff}
+.btn.l{background:var(--card);color:var(--ink);border:2px solid var(--ink)}
+:focus-visible{outline:3px solid var(--ci);outline-offset:3px}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes morph{0%,100%{border-radius:58% 42% 55% 45%/48% 60% 40% 52%}50%{border-radius:40% 60% 38% 62%/62% 38% 62% 38%}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.fl{animation:fl 6s ease-in-out infinite}
+.blob{border-radius:58% 42% 55% 45%/48% 60% 40% 52%;animation:morph 14s ease-in-out infinite}
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* barra superior */
+.top{background:var(--dark);color:#E9E6EA;font-size:13px}
+.top .w{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.top a{color:#E9E6EA;text-decoration:none;margin-left:18px}.top a:first-child{margin-left:0}
+/* encabezado */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.logo img{height:50px;width:auto}
+.logo .b{display:none}
+:root[data-theme=dark] .logo .c{display:none}:root[data-theme=dark] .logo .b{display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo .c{display:none}:root:not([data-theme=light]) .logo .b{display:block}}
+nav.m{display:flex;gap:2px;font-weight:600;font-size:15px}
+nav.m a{color:var(--ink);text-decoration:none;padding:10px 13px;border-radius:999px}
+nav.m a:hover,nav.m a.on{background:var(--rosa);color:var(--fu)}
+.burger{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+#mmenu{display:none;flex-direction:column;padding:6px 24px 18px;border-top:1px solid var(--line)}
+#mmenu a{padding:14px 2px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:17px}
+#mmenu.open{display:flex}
+@media (max-width:980px){nav.m{display:none}.burger{display:inline-flex;align-items:center;justify-content:center}.hcta{display:none}}
+
+/* hero */
+.hero{padding:44px 0 100px;position:relative;overflow:hidden}
+.hero .w{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero .tx{flex:1.1 1 440px}
+.hero h1{font-size:clamp(50px,7vw,86px);line-height:.96;font-weight:800;letter-spacing:-.035em;margin-bottom:26px}
+.hero h1 span{color:var(--fu)}
+.hero p.lead{font-size:19px;margin:0 0 32px}
+.acts{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.crisis{display:flex;gap:14px;align-items:center;margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 18px;max-width:520px}
+.crisis b{display:block;font-family:Urbanist,sans-serif;font-size:17px}
+.crisis small{color:var(--soft);font-size:14px}
+.dot{width:12px;height:12px;border-radius:50%;background:#1FB56B;flex:none;box-shadow:0 0 0 6px rgba(31,181,107,.18)}
+.art{flex:1 1 420px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;position:relative;z-index:0}
+.art .b1{position:absolute;left:-70px;top:-50px;width:340px;height:340px;background:var(--ci);opacity:.85;z-index:-1}
+.art .b2{position:absolute;right:-60px;bottom:-60px;width:300px;height:300px;background:var(--fu2);opacity:.9;z-index:-1;animation-delay:-6s}
+.art .ring{position:absolute;right:-30px;top:-34px;width:120px;height:120px;border-radius:50%;border:3px dashed var(--ink);opacity:.35;z-index:-1;animation:spin 30s linear infinite}
+.ph{overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(42,42,48,.22)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.big{grid-row:span 2;border-radius:240px 240px 32px 32px;height:540px}
+.ph.sm{border-radius:32px;height:262px;animation-delay:-2s}
+.stat{border-radius:32px;height:262px;background:linear-gradient(150deg,#5ED0EE,#1FA6CF);padding:26px;display:flex;flex-direction:column;justify-content:flex-end;color:#0E2B36;animation-delay:-4s;box-shadow:0 30px 60px rgba(31,166,207,.35)}
+.stat .n{font-family:Urbanist,sans-serif;font-size:58px;font-weight:800;line-height:1}
+.stat p{margin:8px 0 0;font-size:15px;font-weight:600;line-height:1.4}
+.stk{position:absolute;z-index:3;border-radius:999px;padding:10px 18px;font:800 14px Urbanist,sans-serif;box-shadow:0 12px 26px rgba(42,42,48,.2)}
+.stk.a{left:-22px;top:70px;background:#fff;color:#2A2A30;border:2px solid #2A2A30;transform:rotate(-7deg)}
+.stk.b{left:24px;bottom:-16px;background:#2A2A30;color:#fff;transform:rotate(6deg)}
+.seal{position:absolute;left:calc(50% - 74px);top:200px;width:148px;height:148px;z-index:2;border-radius:50%;background:#2A2A30;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px rgba(42,42,48,.25)}
+.seal svg.t{position:absolute;inset:0;animation:spin 18s linear infinite}
+@media (max-width:600px){.ph.big{height:400px}.ph.sm,.stat{height:192px}.stat .n{font-size:44px}.seal{display:none}.stk.a{left:0}}
+
+/* convenios */
+.conv{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0}
+.conv .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px}
+.conv p{margin:0;font-weight:700;font-family:Urbanist,sans-serif;font-size:20px}
+.logos{display:flex;flex-wrap:wrap;align-items:center;gap:22px 44px}
+.logos img{height:40px;width:auto;object-fit:contain}
+.logos span{border:2px solid var(--ink);border-radius:999px;padding:8px 18px;font-weight:700;font-size:15px}
+.conv .logos .lg{background:#fff;border-radius:14px;padding:10px 16px}
+
+/* cinta */
+.cinta{background:var(--fu);color:#fff;overflow:hidden;padding:24px 0;transform:rotate(-1.2deg);margin:32px -20px 0}
+.cinta div{display:flex;width:max-content;animation:mq 30s linear infinite;font:800 38px Urbanist,sans-serif;white-space:nowrap}
+.cinta span{display:inline-flex;align-items:center;gap:26px;padding-right:26px}
+
+/* marco */
+.marco{background:#2A2A30;color:#fff;position:relative;overflow:hidden;padding:120px 0 110px;margin-top:-18px}
+.marco .q{position:absolute;right:40px;top:20px;font:800 400px/1 Urbanist,sans-serif;color:#EB268F;opacity:.14}
+.marco .kick{color:#F37DBB}
+.marco blockquote{font:600 clamp(28px,3.6vw,44px)/1.2 Urbanist,sans-serif;margin:20px 0 48px;max-width:1040px}
+.marco blockquote span{color:var(--ci)}
+.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;border-top:1px solid #45454E;padding-top:40px}
+.tri h3{font-size:22px}.tri p{font-size:15px;color:#CFCFD6;margin:10px 0 0}
+
+/* servicios */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:44px}
+.card{border-radius:32px;padding:34px;border:2px solid;display:flex;flex-direction:column;gap:14px;transition:transform .3s}
+.card:hover{transform:translateY(-6px) rotate(-.5deg)}
+.card .ic{width:58px;height:58px;border-radius:18px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(42,42,48,.1)}
+.card h3{font-size:28px;font-weight:800}
+.card p{margin:0;font-size:16px}
+.card ul{margin:0;padding-left:18px;font-size:15px}
+.card .pill{align-self:flex-start;font-size:13px;font-weight:700;border-radius:999px;padding:5px 12px;background:#fff;color:#2A2A30}
+.card a.more{margin-top:auto;font-weight:700}
+.c1{background:var(--rosa);border-color:var(--fu);box-shadow:10px 10px 0 var(--fu)}
+.c2{background:var(--celeste);border-color:var(--ciD);box-shadow:10px 10px 0 var(--ciD)}
+.c3{background:var(--card);border-color:var(--ink);box-shadow:10px 10px 0 var(--ink)}
+
+/* modelo */
+.modelo{background:var(--card)}
+.mtop{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-end;justify-content:space-between}
+.ruta{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin:52px 0 0;position:relative;counter-reset:r}
+.ruta::before{content:"";position:absolute;left:5%;right:5%;top:32px;border-top:3px dashed #F3C3DA}
+.paso{position:relative;text-align:left}
+.paso .n{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 22px Urbanist,sans-serif;color:#fff;background:#0A7AA0;box-shadow:0 0 0 7px var(--card),0 14px 30px rgba(42,42,48,.2);margin-bottom:18px}
+.paso:last-child .n{background:var(--fu)}
+.paso h3{font-size:20px;font-weight:700}
+.paso p{font-size:14.5px;color:var(--soft);margin:6px 0 0}
+@media (max-width:860px){.ruta{grid-template-columns:minmax(0,1fr);gap:4px}.ruta::before{left:31px;right:auto;top:30px;bottom:30px;border-top:0;border-left:3px dashed #F3C3DA}.paso{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 20px;padding:12px 0}.paso .n{grid-row:span 2;margin:0}}
+.niv{display:flex;flex-wrap:wrap;gap:28px;margin-top:72px;align-items:stretch}
+.niv .side{flex:1 1 300px;display:flex;flex-direction:column;gap:10px}
+.niv .side h3{font-size:30px;font-weight:800;margin-bottom:8px}
+.tab{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:64px;padding:12px 18px;border-radius:20px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:700;font-size:16px;text-align:left;cursor:pointer;transition:all .25s}
+.tab small{font-weight:700;font-size:13px;border-radius:999px;padding:4px 10px;background:var(--rosa);color:var(--fu)}
+.tab[aria-selected=true]{background:var(--fu);border-color:#2A2A30;color:#fff;box-shadow:6px 6px 0 #2A2A30;transform:translate(-2px,-2px)}
+.tab[aria-selected=true] small{background:rgba(255,255,255,.22);color:#fff}
+.panel{flex:2 1 460px;border-radius:32px;border:2px solid #2A2A30;background:var(--bg);padding:36px;box-shadow:10px 10px 0 var(--ci);display:flex;flex-direction:column;gap:18px}
+.panel .dur{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.panel .dur b{font:800 64px/1 Urbanist,sans-serif;color:var(--fu)}
+.panel .dur span{font-size:17px;font-weight:600}
+.panel .crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.panel .crit div{background:var(--card);border-radius:20px;padding:20px;border:1px solid var(--line)}
+.panel h4{margin:0 0 6px;font:700 18px Urbanist,sans-serif}
+.panel p{margin:0;font-size:15px;color:var(--soft)}
+.panel .nota{font-size:14px;color:var(--soft)}
+.anio{margin-top:40px;display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;background:linear-gradient(120deg,#0A7AA0,#32BCE1);color:#fff;border-radius:36px;padding:40px 44px}
+.anio .n{font:800 96px/1 Urbanist,sans-serif}
+.anio .n small{font-size:28px;margin-left:6px}
+.anio .t{flex:1 1 380px}
+.anio h3{font-size:30px;font-weight:800}
+.anio p{margin:8px 0 0;font-size:16px;color:#EAF8FD}
+.anio ul{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0;padding:0;list-style:none}
+.anio li{background:rgba(255,255,255,.18);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+
+/* familia */
+.fam .w{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.fam .pics{flex:1 1 380px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fam .pics .ph{border-radius:28px;height:340px;border:0}
+.fam .pics .ph:first-child{box-shadow:10px 10px 0 var(--fu2)}
+.fam .pics .ph:last-child{margin-top:48px;box-shadow:-10px 10px 0 var(--ci)}
+.fam .tx{flex:1 1 420px}
+.ben{display:grid;gap:14px;margin-top:28px}
+.ben div{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px}
+.ben .i{width:44px;height:44px;border-radius:14px;background:var(--rosa);color:var(--fu);display:flex;align-items:center;justify-content:center;flex:none}
+.ben b{display:block;font:700 18px Urbanist,sans-serif}
+.ben span{font-size:15px;color:var(--soft)}
+.equipo{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.equipo span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+
+/* sana */
+.sana{background:var(--celeste);position:relative;overflow:hidden}
+.sana .w{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.sana .tx{flex:1.2 1 440px}
+.sana .sl{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.sana .sl img{width:120px;height:auto;background:#fff;border-radius:18px;padding:8px 12px}
+.temas{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.temas span{background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;border:1px solid transparent}
+.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;margin:26px 0}
+.tres div{background:var(--card);border-radius:22px;padding:20px;border:2px solid var(--ciD)}
+.tres b{display:block;font:800 20px Urbanist,sans-serif;color:var(--ciD)}
+.tres span{font-size:14.5px;color:var(--soft)}
+.sana aside{flex:1 1 320px;background:#2A2A30;color:#fff;border-radius:32px;padding:34px;box-shadow:10px 10px 0 var(--fu2)}
+.sana aside h3{font-size:26px;font-weight:800}
+.sana aside .big{font:800 56px/1 Urbanist,sans-serif;color:var(--ci);margin-top:18px}
+.sana aside p{color:#D8D6DC;font-size:15px;margin:6px 0 0}
+.sana aside .emp{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+.sana aside .emp span{border:1px solid #55555E;border-radius:999px;padding:6px 12px;font-size:13.5px}
+
+/* faq */
+.fq{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;margin-top:44px}
+.fq .l{flex:1 1 280px;display:flex;flex-direction:column;gap:10px}
+.fq input{width:100%;height:54px;padding:0 18px 0 48px;font:inherit;font-size:16px;border:2px solid var(--ink);border-radius:999px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23B0105F' stroke-width='2.4' stroke-linecap='round' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 18px center;color:var(--ink);box-shadow:5px 5px 0 var(--ink);margin-bottom:10px}
+.fq .r{flex:2.2 1 480px;display:flex;flex-direction:column;gap:12px}
+.fq .r h3{font-size:22px;font-weight:700;margin-bottom:4px}
+details{border:1px solid var(--line);border-radius:22px;background:var(--card);box-shadow:0 14px 34px rgba(176,16,95,.07)}
+summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;justify-content:space-between;gap:16px;align-items:center;font:600 18px/1.35 Urbanist,sans-serif;min-height:64px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;background:var(--rosa);color:var(--fu);display:flex;align-items:center;justify-content:center;font-size:22px}
+details[open] summary::after{content:"−"}
+details p{margin:0;padding:0 22px 22px;color:var(--soft);font-size:15.5px}
+summary small{display:block;font:700 12px 'Open Sans',sans-serif;color:var(--fu);margin-bottom:4px}
+.ayuda{padding:22px;border-radius:24px;background:var(--ci);color:#0E2B36;border:2px solid #2A2A30;box-shadow:6px 6px 0 #2A2A30;margin-top:8px}
+.ayuda b{font-size:16px}.ayuda p{margin:6px 0 14px;font-size:14px}
+
+/* sedes */
+.sedes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin-top:44px}
+.sede{background:var(--card);border:1px solid var(--line);border-radius:32px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 34px rgba(176,16,95,.07)}
+.mapa{position:relative;height:190px;background:var(--celeste);overflow:hidden}
+.mapa svg.bgm{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:50%;top:46%;transform:translate(-50%,-100%)}
+.sede .in{padding:24px 26px 26px;display:flex;flex-direction:column;gap:6px;flex:1}
+.sede .ciu{font-size:13px;font-weight:700;color:var(--fu)}
+.sede h3{font-size:24px;font-weight:800}
+.sede .dir{font-size:16px}
+.sede .hab{font-size:13px;color:var(--soft)}
+.sede .bt{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.sede .bt .btn{min-height:44px;padding:0 18px;font-size:14px}
+.hor{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px 26px}
+.hor b{font-family:Urbanist,sans-serif;font-size:18px}
+.hor span{font-size:15px;color:var(--soft)}
+
+/* contacto */
+.cto{background:#2A2A30;color:#fff;position:relative;overflow:hidden}
+.cto .w{display:flex;flex-wrap:wrap;gap:48px;position:relative}
+.cto .tx{flex:1 1 380px}
+.cto h2{color:#fff}
+.cto .lead{color:#D8D6DC}
+.canales{display:grid;gap:12px;margin-top:28px}
+.canales a,.canales div{display:flex;gap:14px;align-items:center;color:#fff;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid #45454E;border-radius:20px;padding:14px 18px}
+.canales b{display:block;font-family:Urbanist,sans-serif;font-size:17px}
+.canales small{color:#C9C7CE;font-size:14px}
+.canales .i{width:42px;height:42px;border-radius:12px;background:#1FB56B;display:flex;align-items:center;justify-content:center;flex:none}
+.canales .i.m{background:var(--fu2)}
+form{flex:1.1 1 420px;background:var(--bg);color:var(--ink);border-radius:32px;padding:34px;display:grid;gap:16px;box-shadow:10px 10px 0 var(--ci)}
+form h3{font-size:26px;font-weight:800}
+label{display:grid;gap:6px;font-weight:700;font-size:14px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--soft)}
+.chk input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px;accent-color:#B0105F}
+.msg{font-size:14px;color:var(--soft);margin:0}
+.msg.err{color:#C1121F;font-weight:700}
+
+/* pie */
+footer{background:#1E1D22;color:#BDBAC2;padding:64px 0 32px;font-size:14px}
+footer .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px}
+footer img{height:56px;width:auto;margin-bottom:14px}
+footer h4{color:#fff;font:700 16px Urbanist,sans-serif;margin:0 0 12px}
+footer a,footer button.lk{color:#E3E3E8;text-decoration:none;display:block;margin:0 0 8px;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:left}
+footer a:hover,footer button.lk:hover{color:#fff;text-decoration:underline}
+footer .legal{border-top:1px solid #38363D;margin-top:40px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1FB56B;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(0,0,0,.25)}
+
+
+/* curvas entre secciones */
+.cv{position:relative}
+.cv::before,.cvb::after{content:"";position:absolute;left:0;right:0;height:clamp(44px,7vw,96px);background:var(--bg);z-index:2;pointer-events:none;-webkit-mask:var(--cvm) center/100% 100% no-repeat;mask:var(--cvm) center/100% 100% no-repeat}
+.cv::before{top:-1px;--cvm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1440V54C1180 22 900 4 640 6 400 8 180 40 0 96Z'/%3E%3C/svg%3E")}
+.cvb::after{bottom:-1px;--cvm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100H1440V4C1180 50 900 92 640 94 400 92 180 66 0 46Z'/%3E%3C/svg%3E")}
+section.cv{padding-top:calc(96px + clamp(44px,7vw,96px))}
+section.cvb{padding-bottom:calc(110px + clamp(44px,7vw,96px))}
+/* diálogos legales */
+dialog{border:0;border-radius:28px;padding:0;max-width:760px;width:calc(100% - 32px);max-height:86vh;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(20,18,24,.6)}
+dialog .hd{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 28px;border-bottom:1px solid var(--line)}
+dialog .hd h3{font-size:24px;font-weight:800}
+dialog .bd{padding:8px 28px 28px;font-size:15px}
+dialog .bd h4{font:700 17px Urbanist,sans-serif;margin:22px 0 6px}
+dialog .bd p{margin:0 0 10px;color:var(--soft)}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer;flex:none}
+</style>
+</head>
+<body id="top">
+
+<div class="top"><div class="w">
+<span>Lun · Mié · Jue 8:00 a 12:00 y 2:00 a 6:00 &nbsp;·&nbsp; Mar · Vie 7:00 a 12:00 y 2:00 a 6:00</span>
+<span><a href="#pqrsf">PQRSF</a><button class="lk" data-open="dlg-derechos" style="background:none;border:0;color:#E9E6EA;font:inherit;cursor:pointer;margin-left:18px;padding:0">Derechos y deberes</button><a href="https://www.instagram.com/mediccolips/">Instagram</a></span>
+</div></div>
+
+<header>
+<div class="w">
+<a class="logo" href="#top" aria-label="Mediccol IPS, volver al inicio"><img class="c" src="img/logo.png" alt="Mediccol IPS"><img class="b" src="img/logo-blanco.png" alt="Mediccol IPS"></a>
+<nav class="m" aria-label="Menú principal">
+<a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#modelo">Modelo SMATH</a><a href="#sana">Programa SANA</a><a href="#preguntas">Preguntas</a><a href="#sedes">Sedes</a>
+</nav>
+<div style="display:flex;gap:10px;align-items:center">
+<a href="#contacto" class="btn d hcta">Agendar valoración</a>
+<button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mmenu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+<nav id="mmenu" aria-label="Menú móvil">
+<a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#modelo">Modelo SMATH</a><a href="#sana">Programa SANA</a><a href="#preguntas">Preguntas</a><a href="#sedes">Sedes</a><a href="#contacto">Agendar valoración</a>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<div class="w">
+<div class="tx">
+<h1 class="up">Sanar en familia.<br><span>Crecer</span> en comunidad.</h1>
+<p class="lead up" style="animation-delay:.15s">En Mediccol IPS acompañamos a las personas y a sus familias en salud mental y adicciones, con un modelo de atención humanizado y transdisciplinario.</p>
+<div class="acts">
+<a href="#contacto" class="btn p">Agendar una valoración</a>
+<a href="#modelo" style="font-weight:700;color:var(--ink);padding:14px 8px">Ver cómo trabajamos →</a>
+</div>
+<div class="crisis"><span class="dot" aria-hidden="true"></span><div><b>Nunca estás solo</b><small>Nuestros usuarios cuentan con acompañamiento en crisis las 24 horas, los 7 días de la semana, con un profesional en salud mental.</small></div></div>
+</div>
+<div class="art" aria-label="Equipo de Mediccol">
+<div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
+<div class="stk a">Atención humanizada</div>
+<div class="stk b">Modelo transdisciplinario</div>
+<div class="seal" aria-hidden="true">
+<svg class="t" viewBox="0 0 148 148" width="148" height="148"><defs><path id="cir" d="M74 74 m-54 0 a54 54 0 1 1 108 0 a54 54 0 1 1 -108 0"/></defs><text fill="#fff" style="font:700 12.5px Urbanist,sans-serif;letter-spacing:3.4px"><textPath href="#cir">SANAR EN FAMILIA · CRECER EN COMUNIDAD ·</textPath></text></svg>
+<svg width="40" height="40" viewBox="0 0 24 24" fill="#EB268F"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+</div>
+<div class="ph big fl"><img src="img/foto-1.jpg" alt="Profesional de Mediccol IPS" style="object-position:35% center"></div>
+<div class="ph sm fl"><img src="img/foto-2.jpg" alt="Terapeuta de Mediccol IPS"></div>
+<div class="stat fl"><div class="n">+20</div><p>años de experiencia del equipo acompañando procesos de adicción</p></div>
+</div>
+</div>
+</section>
+
+<div class="conv" aria-label="Convenios"><div class="w">
+<p>Atendemos usuarios de</p>
+<div class="logos"><span class="lg"><img src="img/sura.png" alt="SURA"></span><span class="lg"><img src="img/sanitas.png" alt="EPS Sanitas"></span><span class="lg"><img src="img/fomag.png" alt="FOMAG"></span><span>Particular</span></div>
+</div></div>
+
+<div style="overflow:hidden;padding:8px 0"><div class="cinta" aria-hidden="true"><div id="cinta"></div></div></div>
+
+<section class="marco cvb" id="quienes">
+<div class="q" aria-hidden="true">”</div>
+<div class="w">
+<p class="kick">Nuestro marco institucional</p>
+<blockquote>“La vivencia comunitaria genera una nueva cultura de las relaciones humanas.” Por eso tomamos distancia de las intervenciones que estigmatizan y abrimos un camino <span>interdisciplinario</span>, centrado en la persona.</blockquote>
+<div class="tri">
+<div><h3>Misión</h3><p>Prestar servicios de promoción, prevención y tratamiento de intervención clínica, con programas ambulatorio y hospital día, con énfasis multidisciplinar, integral y psicoterapéutico en salud mental, adicciones, autolesión e ideación suicida, con calidad y seguridad del paciente.</p></div>
+<div><h3>Visión 2030</h3><p>Ser la empresa líder del Eje Cafetero en salud mental, adicciones, autolesión e ideación suicida, con convenios públicos y privados, capacitación continua e investigación permanente.</p></div>
+<div><h3>Habilitación</h3><p>En Manizales, habilitados por la Dirección Territorial de Salud de Caldas. En Armenia, por la Gobernación del Quindío.</p></div>
+</div>
+</div>
+</section>
+
+<section id="servicios">
+<div class="w">
+<p class="kick">Nuestros servicios</p>
+<h2>Tres caminos para acompañarte.</h2>
+<p class="lead">Cada proceso se construye a partir de una valoración inicial y se ajusta a lo que tú y tu familia necesitan.</p>
+<div class="cards">
+<article class="card c1">
+<div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B0105F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+<span class="pill">3, 6 u 8 meses según el riesgo</span>
+<h3>Programa Ambulatorio</h3>
+<p>Acompañamiento del equipo interdisciplinario sin hospitalización, con consultas, intervenciones individuales y grupales, y seguimiento según tus necesidades.</p>
+<ul><li>Psiquiatría, psicología y medicina general</li><li>Trabajo social, terapia familiar y enfermería</li><li>Tres niveles: riesgo bajo, medio y alto</li></ul>
+<a class="more" href="#modelo">Conocer los niveles →</a>
+</article>
+<article class="card c2">
+<div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0A6E90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6M12 8v4M10 10h4"/></svg></div>
+<span class="pill">8 meses · 4 horas diarias</span>
+<h3>Hospital Día</h3>
+<p>Internación parcial con acompañamiento terapéutico estructurado durante la jornada y mayor intensidad de intervención, para quien más lo necesita.</p>
+<ul><li>20 horas a la semana</li><li>Medicamentos, laboratorios y terapias de grupo</li><li>Entrenamiento en autocuidado e integración social y laboral</li></ul>
+<a class="more" href="#modelo" style="color:var(--ciD)">Ver cómo funciona →</a>
+</article>
+<article class="card c3">
+<div class="ic"><img src="img/sana.png" alt="" style="width:46px;height:auto"></div>
+<span class="pill" style="background:var(--rosa);color:var(--fu)">Particulares y empresas</span>
+<h3>Programa SANA</h3>
+<p>Acompañamiento clínico y emocional para duelo, ansiedad, estrés y crisis vitales, para niños, adolescentes y adultos, presencial o virtual.</p>
+<ul><li>Procesos terapéuticos individuales</li><li>Grupos de duelo cada 15 días</li><li>Bienestar emocional en empresas</li></ul>
+<a class="more" href="#sana" style="color:var(--ink)">Conocer SANA →</a>
+</article>
+</div>
+</div>
+</section>
+
+<section class="modelo cv cvb" id="modelo">
+<div class="w">
+<div class="mtop">
+<div><p class="kick">Nuestro modelo de atención</p>
+<h2>SMATH: Salud Mental y Adicciones hacia la Transformación Humana.</h2></div>
+<p class="lead" style="flex:1 1 380px;margin:0">Es la forma en que prestamos el Programa Ambulatorio y Hospital Día: un modelo propio, construido con evidencia científica y adaptado a nuestra región, que ve a cada persona en lo biológico, mental, social, cultural y espiritual.</p>
+</div>
+
+<div class="ruta">
+<div class="paso"><div class="n">1</div><h3>Valoración</h3><p>Psiquiatría o medicina general y psicología conocen tu caso.</p></div>
+<div class="paso"><div class="n">2</div><h3>Clasificación del riesgo</h3><p>Definimos tu nivel y evaluamos el núcleo familiar.</p></div>
+<div class="paso"><div class="n">3</div><h3>Intervención</h3><p>Ambulatoria u Hospital Día, con objetivos individuales.</p></div>
+<div class="paso"><div class="n">4</div><h3>Egreso</h3><p>Cuando hay resultados en todas las esferas evaluadas.</p></div>
+<div class="paso"><div class="n">5</div><h3>Prevención de recaída</h3><p>Te seguimos acompañando durante 12 meses.</p></div>
+</div>
+
+<div class="niv">
+<div class="side">
+<h3>Un plan según tu nivel.</h3>
+<p class="lead" style="margin:0 0 10px;font-size:16px">Elige un nivel para ver a quién está dirigido. Tu nivel lo define el equipo en la valoración inicial.</p>
+<div role="tablist" aria-label="Niveles de atención" id="tabs"></div>
+</div>
+<div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+</div>
+
+<div class="anio">
+<div class="n">12<small>meses</small></div>
+<div class="t"><h3>Y un año más a tu lado.</h3>
+<p>Quien culmina con éxito su proceso, en cualquier nivel o programa, entra al acompañamiento de prevención de recaída con controles de psicología y psiquiatría durante 12 meses.</p>
+<ul><li>Grupos de apoyo quincenales para egresados, sin costo</li><li>Terapias multifamiliares semanales, sin costo</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="fam" style="padding-top:40px">
+<div class="w">
+<div class="pics"><div class="ph"><img src="img/foto-3.jpg" alt="Profesional de Mediccol en consultorio"></div><div class="ph"><img src="img/foto-4.jpg" alt="Profesional de Mediccol"></div></div>
+<div class="tx">
+<p class="kick">Con tu familia</p>
+<h2>Nadie sana solo.</h2>
+<p class="lead" style="margin-top:16px">La familia hace parte del proceso. Fortalecemos las redes de apoyo y promovemos entornos favorables para el bienestar, siempre respetando tu autonomía y confidencialidad.</p>
+<div class="ben">
+<div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span><p style="margin:0"><b>Psicoterapia familiar</b><span>Espacios de orientación e intervención con el núcleo familiar.</span></p></div>
+<div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87"/></svg></span><p style="margin:0"><b>Convivencia y comunidad</b><span>Terapias multifamiliares y grupos de apoyo que crean red.</span></p></div>
+<div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><p style="margin:0"><b>Acompañamiento en crisis 24/7</b><span>Para nuestros usuarios, siempre con un profesional en salud mental.</span></p></div>
+</div>
+<p class="kick" style="margin-top:30px">Nuestro equipo interdisciplinario</p>
+<div class="equipo" id="equipo"></div>
+</div>
+</div>
+</section>
+
+<section class="sana cv cvb" id="sana">
+<div class="w">
+<div class="tx">
+<div class="sl"><img src="img/sana.png" alt="Programa SANA Mediccol IPS"><p class="kick" style="margin:0">Programa SANA · para particulares</p></div>
+<h2>Un espacio para sanar lo que duele.</h2>
+<p class="lead" style="margin-top:16px">SANA es la iniciativa de Mediccol IPS para acompañar el bienestar psicológico de las personas, sus vínculos y sus contextos. Atendemos niños, niñas, adolescentes, adultos y adultos mayores, de forma presencial y virtual.</p>
+<div class="temas" id="temas"></div>
+<div class="tres">
+<div><b>Intervención</b><span>Espacios terapéuticos individuales y grupales.</span></div>
+<div><b>Formación</b><span>Grupos vivenciales para comprender las pérdidas y aprender a cuidarse.</span></div>
+<div><b>Integración</b><span>Redes de apoyo y actividades que dan sentido de vida.</span></div>
+</div>
+<div class="acts"><a class="btn p" href="https://wa.me/573122812428?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20Programa%20SANA">Escribir a SANA por WhatsApp</a><a href="https://www.instagram.com/programa_sana_de_duelos" style="font-weight:700;color:var(--ink);padding:14px 8px">Ver SANA en Instagram →</a></div>
+</div>
+<aside>
+<h3>También para empresas</h3>
+<p>Capacitaciones, escuelas de padres y procesos de salud mental organizacional para colaboradores y sus familias.</p>
+<div class="big">+10 años</div>
+<p>de trayectoria en duelo y bienestar emocional.</p>
+<p style="margin-top:18px;font-weight:700;color:#fff">Han confiado en nosotros</p>
+<div class="emp"><span>Casa Luker</span><span>Coocalpro</span><span>Zagales</span><span>Nicole SAS</span><span>Alcaldía de Manizales</span></div>
+<a class="btn" style="background:#fff;color:#2A2A30" href="https://wa.me/573122812428?text=Hola%2C%20quiero%20una%20propuesta%20de%20SANA%20para%20mi%20empresa">Pedir propuesta para mi empresa</a>
+</aside>
+</div>
+</section>
+
+<section id="preguntas">
+<div class="w">
+<div style="text-align:center;max-width:720px;margin:0 auto">
+<p class="kick">Te escuchamos</p>
+<h2>Preguntas frecuentes</h2>
+<p class="lead" style="margin:14px auto 0">Lo que los pacientes y sus familias nos preguntan con más frecuencia.</p>
+</div>
+<div class="fq">
+<div class="l">
+<label for="fbus" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar en preguntas frecuentes</label>
+<input type="search" id="fbus" placeholder="Busca tu pregunta…" autocomplete="off">
+<div role="tablist" aria-label="Temas" id="fcats" style="display:flex;flex-direction:column;gap:8px"></div>
+<div class="ayuda"><b>¿No encuentras tu respuesta?</b><p>Escríbenos y nuestro equipo te orienta.</p><a class="btn d" href="#contacto" style="min-height:44px">Escríbenos</a></div>
+</div>
+<div class="r"><h3 id="ftit"></h3><div id="flist" style="display:flex;flex-direction:column;gap:12px"></div></div>
+</div>
+</div>
+</section>
+
+<section id="sedes" style="padding-top:40px">
+<div class="w">
+<p class="kick">Dónde estamos</p>
+<h2>Tres sedes en el Eje Cafetero.</h2>
+<div class="sedes" id="lsedes"></div>
+<div class="hor"><b>Horario de atención</b><span>Lunes, miércoles y jueves: 8:00 a 12:00 y 2:00 a 6:00</span><span>Martes y viernes: 7:00 a 12:00 y 2:00 a 6:00</span></div>
+</div>
+</section>
+
+<section class="cto cv" id="contacto">
+<div class="w">
+<div class="tx">
+<p class="kick" style="color:#F37DBB">Da el primer paso</p>
+<h2>Agenda tu valoración.</h2>
+<p class="lead" style="margin-top:16px">Déjanos tus datos y te respondemos por WhatsApp desde la sede que elijas. Te orientamos sobre el ingreso, los requisitos de tu asegurador y los documentos que necesitas.</p>
+<div class="canales">
+<a href="https://wa.me/573128552589"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></span><span><b>Manizales · Agendamiento</b><small>+57 312 855 2589</small></span></a>
+<a href="https://wa.me/573052896394"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span><span><b>Armenia · Agendamiento</b><small>+57 305 289 6394</small></span></a>
+<a href="https://wa.me/573122812428"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span><span><b>Programa SANA · particulares</b><small>+57 312 281 2428</small></span></a>
+<div id="pqrsf"><span class="i m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 7l8 6 8-6"/></svg></span><span><b>PQRSF · Atención al usuario (SIAU)</b><small>Peticiones, quejas, reclamos, sugerencias y felicitaciones: <a href="mailto:mediccolsiau@gmail.com" style="display:inline;padding:0;border:0;background:none;color:#fff">mediccolsiau@gmail.com</a></small></span></div>
+</div>
+</div>
+<form id="fcita" novalidate>
+<h3>Solicitar valoración</h3>
+<div class="two">
+<label>Nombre completo<input id="f-nombre" name="nombre" autocomplete="name" required></label>
+<label>Celular<input id="f-cel" name="cel" type="tel" inputmode="tel" autocomplete="tel" required></label>
+</div>
+<div class="two">
+<label>¿Qué buscas?<select id="f-serv" name="serv">
+<option>Valoración inicial (Ambulatorio u Hospital Día)</option>
+<option>Programa SANA (particular)</option>
+<option>Información para mi empresa</option>
+<option>Otra consulta</option>
+</select></label>
+<label>Sede<select id="f-sede" name="sede">
+<option value="manizales">Manizales</option>
+<option value="armenia">Armenia</option>
+</select></label>
+</div>
+<div class="two">
+<label>Asegurador<select id="f-aseg" name="aseg"><option>SURA</option><option>Sanitas</option><option>FOMAG</option><option>Particular</option><option>Otro</option></select></label>
+<label>La atención es para<select id="f-para" name="para"><option>Mí</option><option>Un familiar</option></select></label>
+</div>
+<label>Cuéntanos brevemente (opcional)<textarea id="f-msg" name="msg"></textarea></label>
+<label class="chk"><input type="checkbox" id="f-ok" required><span>Autorizo el tratamiento de mis datos según la <button type="button" class="lk" data-open="dlg-datos" style="background:none;border:0;padding:0;font:inherit;color:var(--fu);text-decoration:underline;cursor:pointer">política de tratamiento de datos</button> de Mediccol IPS.</span></label>
+<button class="btn p" type="submit">Enviar por WhatsApp</button>
+<p class="msg" id="fmsg">Se abrirá WhatsApp con tu mensaje listo para la sede elegida.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="w">
+<div class="g">
+<div><img src="img/logo-blanco.png" alt="Mediccol IPS"><p style="margin:0">Salud mental y adicciones, con un modelo humanizado y transdisciplinario. Manizales y Armenia.</p></div>
+<div><h4>Navega</h4><a href="#servicios">Servicios</a><a href="#modelo">Modelo SMATH</a><a href="#sana">Programa SANA</a><a href="#preguntas">Preguntas frecuentes</a><a href="#sedes">Sedes</a></div>
+<div><h4>Contacto</h4><a href="https://wa.me/573128552589">Manizales: +57 312 855 2589</a><a href="https://wa.me/573052896394">Armenia: +57 305 289 6394</a><a href="https://wa.me/573122812428">SANA: +57 312 281 2428</a><a href="mailto:contacto@mediccolips.com">contacto@mediccolips.com</a><a href="https://www.instagram.com/mediccolips/">Instagram @mediccolips</a></div>
+<div><h4>Información legal</h4><button class="lk" data-open="dlg-derechos">Derechos y deberes de los usuarios</button><button class="lk" data-open="dlg-datos">Política de tratamiento de datos</button><a href="#pqrsf">PQRSF</a><p style="margin:8px 0 0;font-size:13px">Habilitación: Guayacanes 170010214801 · Palmas 170010214804 · Armenia 630010213801</p></div>
+</div>
+<div class="legal"><span>© 2026 Mediccol IPS S.A.S. · NIT 900476271-7</span><span>Diseño y desarrollo: MetNet</span></div>
+</div>
+</footer>
+
+<a class="wa" href="https://wa.me/573128552589" aria-label="Escribir por WhatsApp a Mediccol"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
+
+<dialog id="dlg-derechos" aria-labelledby="dd-t"><div class="hd"><h3 id="dd-t">Derechos y deberes de los usuarios</h3><button class="x" type="button" data-close aria-label="Cerrar">×</button></div><div class="bd"><p>MEDICCOL IPS lo invita a que conozca y haga valer sus derechos y a cumplir sus deberes.</p>
+<p>MEDICCOL IPS vela por el cumplimiento de los derechos y deberes que usted tiene como paciente.</p>
+<h4>DERECHOS DE LOS PACIENTES</h4>
+<p>Que se les garantice el cumplimiento de los derechos que establece la constitución y la ley.</p>
+<p>Recibir los recursos humanos y técnicos disponibles para evitar el daño a la integridad física y mental.</p>
+<p>Elegir libremente a los profesionales de la salud para que le presten el servicio siempre y cuando estos profesionales estén adscritos a la institución.</p>
+<p>Acceder a los diferentes servicios de Mediccol IPS</p>
+<p>Recibir un trato digno respetando las creencias, costumbres y sin discriminación alguna.</p>
+<p>Disfrutar de una comunicación plena adecuada con los funcionarios, que le permitan obtener toda la información necesaria respecto a su salud y tratamiento.</p>
+<p>Contar con la confidencialidad y secreto profesional de todos los informes de la historia clínica, procedimientos y/o resultados; y que solo con su autorización pueda ser conocido.</p>
+<p>Recibir atención amable, respuesta y oportuna cuando se presenten peticiones, quejas, reclamos y sugerencias.</p>
+<p>Aceptar o rechazar los tratamientos.</p>
+<p>Ser referido a otras instituciones cuando sea necesario.</p>
+<p>Que las instrucciones médicas se reciban por escrito y sean explicadas claramente.</p>
+<h4>DEBERES DE LOS PACIENTES</h4>
+<p>Procurar el cuidado integral de la salud propia y la de su entorno familiar, acatando</p>
+<p>las recomendaciones dadas por el personal de salud.</p>
+<p>Suministrar al equipo de salud información veraz, clara y completa sobre sus antecedentes, síntomas y condiciones de salud.</p>
+<p>Brindar un trato respetuoso, digno y cordial al personal de la institución, a los demás usuarios y acompañantes.</p>
+<p>Cumplir con las recomendaciones e indicaciones dadas por el personal de la institución para el adecuado acceso y continuidad de los servicios de salud.</p>
+<p>Presentar de manera oportuna la documentación requerida para la prestación de los servicios.</p>
+<p>Cuidar, respetar y mantener en adecuado estado de orden y limpieza las instalaciones de la institución, haciendo uso responsable de los espacios y recursos disponibles.</p>
+<p>Hacer uso adecuado y racional de los recursos institucionales, evitando el desperdicio o daño de los mismos.</p>
+<p>Cumplir con las obligaciones económicas que correspondan, de acuerdo con la normatividad vigente y los servicios recibidos.</p>
+<p>Actuar de manera solidaria y responsable ante situaciones que pongan en riesgo la vida o la salud de otras personas.</p>
+<p>Asistir de manera puntual a las consultas, terapias y actividades programadas, informando oportunamente en caso de no poder asistir.</p>
+<p>Mantener un comportamiento adecuado en los espacios individuales y grupales, favoreciendo el respeto, la convivencia y el desarrollo adecuado de las actividades terapéuticas.</p>
+<h4>DERECHOS EN SALUD MENTAL</h4>
+<p>Derecho a recibir atención integral e integrada y humanizada por el equipo humano y los servicios especializados en salud mental.</p>
+<p>Derecho a recibir información clara, oportuna, veraz y completa de las circunstancias relacionadas con su estado de salud, diagnóstico, tratamiento y pronóstico, incluyendo el propósito, método, duración probable y beneficios que se esperan, así como sus riesgos y las secuelas, de los hechos o situaciones causantes de su deterioro y de las circunstancias relacionadas con su seguridad social.</p>
+<p>Derecho a recibir la atención especializada e interdisciplinaria y los tratamientos con la mejor evidencia científica de acuerdo con los avances científicos en salud mental.</p>
+<p>Derecho a que las intervenciones sean las menos restrictivas de las libertades individuales de acuerdo a la ley vigente.</p>
+<p>Derecho a tener un proceso psicoterapéutico, con los tiempos y sesiones necesarias para asegurar un trato digno para obtener resultados en términos de cambio, bienestar y calidad de vida.</p>
+<p>Derecho a recibir psicoeducación a nivel individual y familiar sobre su trastorno mental y las formas de autocuidado.</p>
+<p>Derecho a recibir incapacidad laboral, en los términos y condiciones dispuestas por el profesional de la salud tratante, garantizando la recuperación en la salud de la persona.</p>
+<p>Derecho a ejercer sus derechos civiles y en caso de incapacidad que su incapacidad para ejercer estos derechos sea determinada por un juez de conformidad con la ley 1306 de 2009 y demás legislación vigente.</p>
+<p>Derecho a no ser discriminado o estigmatizado, por su condición de persona sujeto de atención en salud mental.</p>
+<p>Derecho a recibir o rechazar ayuda espiritual o religiosa de acuerdo con sus creencias.</p>
+<p>Derecho a acceder y mantener el vínculo con el sistema educativo y el empleo, y no ser excluido por causa de su trastorno mental</p>
+<p>Derecho a recibir el medicamento que requiera siempre con fines terapéuticos o diagnósticos.</p>
+<p>Derecho a exigir que sea tenido en cuenta el consentimiento informado para recibir el tratamiento.</p>
+<p>Derecho a no ser sometido a ensayos clínicos ni tratamientos experimentales sin su consentimiento informado.</p>
+<p>Derecho a la confidencialidad de la información relacionada con su proceso de atención y respetar la intimidad de otros pacientes.</p>
+<p>Derecho al Reintegro a su familia y comunidad.</p></div></dialog>
+<dialog id="dlg-datos" aria-labelledby="dt-t"><div class="hd"><h3 id="dt-t">Política de tratamiento de datos</h3><button class="x" type="button" data-close aria-label="Cerrar">×</button></div><div class="bd"><h4>POLÍTICA PARA EL TRATAMIENTO DE DATOS PERSONALES</h4>
+<h4>1. OBJETO</h4>
+<p>Establecer las reglas, responsabilidades y procedimientos para la recolección, almacenamiento, uso, circulación, transmisión, transferencia, conservación, actualización y supresión de datos personales tratados por MEDICCOL IPS S.A.S. (NIT 900476271-7), garantizando el hábeas data, la intimidad, la confidencialidad, la dignidad y los demás derechos de los titulares.</p>
+<h4>2. ALCANCE</h4>
+<p>Aplica a todas las sedes, procesos, servicios y bases de datos de MEDICCOL IPS S.A.S. (NIT 900476271-7), en medios físicos o digitales. Es obligatoria para directivos, trabajadores, profesionales de salud, contratistas, practicantes, proveedores, operadores tecnológicos y terceros que accedan a información por razón de su vínculo con la IPS. Comprende pacientes y usuarios, representantes, acudientes, familiares o contactos autorizados, trabajadores, aspirantes, contratistas, proveedores, visitantes y demás titulares.</p>
+<h4>3. IDENTIFICACIÓN DEL RESPONSABLE</h4>
+<p>Razón social: MEDICCOL IPS S.A.S. (NIT 900476271-7)</p>
+<h4>NIT: 900476271-7.</h4>
+<p>Domicilio principal: Carrera 23 N. 68 17 Barrio Milán</p>
+<p>Sedes: Av Santander – Guayacanes – Palmas - Armenia</p>
+<p>Correo para protección de datos: mediccolipssas@gmail.com.</p>
+<p>Teléfono: 8869030</p>
+<h4>4. MARCO NORMATIVO</h4>
+<p>Constitución Política de Colombia, artículo 15.</p>
+<p>Ley Estatutaria 1581 de 2012 y sus normas reglamentarias y modificatorias.</p>
+<p>Decreto 1074 de 2015, en especial las disposiciones del régimen de protección de datos personales.</p>
+<p>Decreto 1377 de 2013, compilado en el Decreto 1074 de 2015.</p>
+<p>Decreto 090 de 2018 y disposiciones vigentes sobre Registro Nacional de Bases de Datos (RNBD), cuando sean aplicables.</p>
+<p>Ley 23 de 1981, Ley 1751 de 2015 y normas sobre ética, intimidad y reserva de la información en salud.</p>
+<p>Resolución 1995 de 1999 y Resolución 839 de 2017, sobre historia clínica, custodia y conservación.</p>
+<p>Circulares, instrucciones y guías vigentes de la Superintendencia de Industria y Comercio y demás autoridades competentes.</p>
+<h4>5. DEFINICIONES</h4>
+<p>Dato personal: Información vinculada o asociable a una persona natural identificada o identificable.</p>
+<p>Dato sensible: Dato que afecta la intimidad o cuyo uso indebido puede generar discriminación; incluye datos de salud, biométricos y otros previstos en la ley.</p>
+<p>Titular: Persona natural cuyos datos son objeto de tratamiento.</p>
+<p>Responsable: Quien decide sobre la base de datos o las finalidades y medios del tratamiento.</p>
+<p>Encargado: Quien trata datos por cuenta del responsable.</p>
+<p>Tratamiento: Cualquier operación sobre datos, como recolección, almacenamiento, uso, circulación, transmisión o supresión.</p>
+<p>Autorización: Consentimiento previo, expreso e informado del titular, cuando sea exigible.</p>
+<p>Aviso de privacidad: Comunicación que informa al titular sobre la existencia de la política, cómo consultarla y las finalidades del tratamiento.</p>
+<p>Transmisión: Comunicación de datos a un encargado para que los trate por cuenta del responsable.</p>
+<p>Transferencia: Comunicación de datos a otro responsable, dentro o fuera del país.</p>
+<p>Videovigilancia: Captación, grabación, almacenamiento, consulta, reproducción o entrega de imágenes de personas identificadas o identificables.</p>
+<h4>6. PRINCIPIOS</h4>
+<p>Legalidad: tratamiento sujeto a la Constitución y la ley.</p>
+<p>Finalidad: uso para propósitos legítimos, específicos e informados.</p>
+<p>Libertad: autorización previa, expresa e informada cuando sea exigible; no se presume.</p>
+<p>Veracidad o calidad: datos veraces, completos, exactos, actualizados, comprobables y comprensibles.</p>
+<p>Transparencia: el titular puede conocer la existencia y el uso de sus datos.</p>
+<p>Acceso y circulación restringida: acceso limitado a personas autorizadas y con necesidad funcional o habilitación legal.</p>
+<p>Seguridad: medidas técnicas, humanas y administrativas para evitar pérdida, adulteración o acceso no autorizado.</p>
+<p>Confidencialidad: reserva incluso después de terminar el vínculo con MEDICCOL.</p>
+<p>Necesidad y proporcionalidad: recolectar solo lo adecuado y necesario para la finalidad.</p>
+<p>Responsabilidad demostrada: conservar evidencia de medidas, controles, autorizaciones y capacitación.</p>
+<h4>7. CATEGORÍAS DE DATOS</h4>
+<h4>7.1 Datos de identificación y contacto</h4>
+<p>Nombres, apellidos, identificación, fecha de nacimiento, edad, dirección, teléfonos, correo, datos de contacto de emergencia y otros datos necesarios para identificar y localizar al titular.</p>
+<h4>7.2 Datos sensibles y relativos a la salud</h4>
+<p>MEDICCOL trata, cuando es necesario para la prestación y gestión de servicios de salud, información sobre estado de salud física y mental, antecedentes, diagnósticos, síntomas, valoraciones psicológicas y psiquiátricas, tratamientos, evolución, medicamentos, remisiones, resultados, información de trabajo social, discapacidad y consumo de sustancias. Estos datos son sensibles y estarán sujetos a reserva y controles reforzados.</p>
+<h4>7.3 Niños, niñas y adolescentes</h4>
+<p>Se tratarán datos de menores únicamente respetando su interés superior, derechos fundamentales, intimidad y derecho a ser escuchados, considerando edad, madurez y autonomía. Se verificará la legitimación del representante cuando se requiera autorización, sin desconocer la autonomía progresiva ni las reglas especiales de confidencialidad en salud.</p>
+<h4>7.4 Datos laborales, contractuales y de proveedores</h4>
+<p>Se podrán tratar datos de identificación, contacto, formación, experiencia, afiliaciones, nómina, pagos, desempeño, seguridad y salud en el trabajo, contratación, selección, ejecución contractual y cumplimiento legal. Los datos sensibles laborales se tratarán solo cuando exista habilitación legal y necesidad legítima.</p>
+<h4>7.5 Imágenes de videovigilancia</h4>
+<p>MEDICCOL podrá captar imágenes en accesos, salas de espera, pasillos y otras zonas comunes previamente evaluadas y señalizadas, para seguridad de personas y bienes, prevención y verificación de incidentes y apoyo a la gestión de emergencias. El acceso será restringido. No se instalarán cámaras en baños, vestidores, consultorios ni espacios de atención clínica individual. La grabación de audio no se realizará como finalidad ordinaria; si los equipos tienen micrófonos, deberán deshabilitarse mientras no exista evaluación jurídica específica.</p>
+<h4>8. FINALIDADES</h4>
+<h4>8.1 Usuarios y pacientes</h4>
+<p>Identificar y registrar usuarios, verificar identidad y administrar admisiones.</p>
+<p>Programar, confirmar, modificar y recordar citas y gestionar agendas.</p>
+<p>Prestar servicios de salud, valoraciones, diagnósticos, intervenciones, tratamientos, seguimiento, remisiones y continuidad asistencial.</p>
+<p>Elaborar, actualizar, custodiar y conservar historias clínicas y registros asistenciales conforme a la ley.</p>
+<p>Gestionar autorizaciones, referencias, contrarreferencias, auditorías, cuentas médicas, facturación, pagos y cobros.</p>
+<p>Atender solicitudes, peticiones, quejas, reclamos, encuestas y acciones de mejoramiento.</p>
+<p>Cumplir obligaciones sanitarias, legales, contractuales, contables y de vigilancia y control.</p>
+<p>Coordinar atención con EPS, aseguradores, responsables de pago y prestadores cuando exista fundamento jurídico y se limite la información a lo necesario.</p>
+<p>Realizar análisis de calidad, demanda, gestión del riesgo y estadísticas, preferiblemente con datos anonimizados o seudonimizados.</p>
+<p>Contactar al titular o representante para asuntos asistenciales, seguridad y continuidad.</p>
+<p>Proteger usuarios, trabajadores, visitantes e instalaciones mediante controles de seguridad y videovigilancia señalizada.</p>
+<h4>8.2 Trabajadores, aspirantes y contratistas</h4>
+<p>Gestionar selección, vinculación, contratación, nómina, pagos, afiliaciones, formación, bienestar, evaluación y retiro.</p>
+<p>Gestionar seguridad y salud en el trabajo, prevención de riesgos y atención de accidentes e incidentes.</p>
+<p>Administrar controles de acceso físico y lógico y proteger activos institucionales.</p>
+<p>Cumplir obligaciones laborales, contractuales, contables, tributarias y legales.</p>
+<h4>8.3 Proveedores y aliados</h4>
+<p>Verificar requisitos, administrar contratos, ejecutar servicios, gestionar pagos, evaluar cumplimiento y atender obligaciones legales y de auditoría.</p>
+<h4>8.4 Mercadeo y comunicaciones promocionales</h4>
+<p>El envío de publicidad, promociones, ofertas o información comercial no indispensable para la atención requerirá autorización específica cuando sea exigible. La negativa o revocatoria no afectará la atención en salud. No se usarán datos clínicos para publicidad o perfilamiento comercial sin fundamento jurídico y autorización válida cuando corresponda.</p>
+<h4>8.5 Investigación, docencia y estadísticas</h4>
+<p>La utilización para investigación, docencia, publicaciones o análisis externos exige verificar fundamento jurídico, autorizaciones y aprobaciones aplicables. Se preferirá información anonimizada. El interés académico no habilita por sí solo la divulgación de datos clínicos identificables.</p>
+<h4>9. AUTORIZACIÓN Y DEBER DE INFORMACIÓN</h4>
+<p>MEDICCOL solicitará autorización previa, expresa e informada por medios físicos o electrónicos verificables cuando sea exigible, y conservará prueba. Informará tratamiento y finalidades, carácter facultativo de preguntas sobre datos sensibles o de menores, derechos del titular e identificación y canales del responsable.</p>
+<p>La autorización para datos sensibles será explícita. Se informará que el titular no está obligado a autorizar su tratamiento, sin perjuicio de las bases legales y excepciones aplicables a la prestación de servicios de salud. Una autorización general no habilita cualquier uso ni la circulación indiscriminada.</p>
+<p>Cuando exista excepción legal a la autorización, MEDICCOL documentará el fundamento y seguirá cumpliendo los principios y deberes de protección.</p>
+<h4>10. TRATAMIENTO DE DATOS DE MENORES</h4>
+<p>Se respetará el interés superior, los derechos fundamentales y el derecho del menor a ser escuchado. La opinión se valorará según edad, madurez y autonomía. Se verificará la representación cuando corresponda. El acceso de padres o acudientes a información clínica no es automático ni ilimitado: se evaluará según ley, autonomía progresiva, confidencialidad, interés superior y circunstancias clínicas.</p>
+<h4>11. DERECHOS DE LOS TITULARES</h4>
+<p>Conocer, actualizar y rectificar sus datos.</p>
+<p>Solicitar prueba de la autorización cuando sea exigible.</p>
+<p>Ser informado sobre el uso dado a sus datos.</p>
+<p>Presentar consultas y reclamos ante MEDICCOL y acudir a la SIC una vez agotado el trámite legal aplicable.</p>
+<p>Solicitar revocatoria y/o supresión cuando proceda; estos derechos no son absolutos y pueden existir deberes legales de conservación.</p>
+<p>Acceder gratuitamente a sus datos en los términos legales.</p>
+<p>Abstenerse de responder preguntas sobre datos sensibles o de menores cuando la respuesta sea facultativa.</p>
+<h4>12. ACCESO Y ENTREGA DE INFORMACIÓN</h4>
+<p>La información podrá suministrarse al titular, causahabientes o representantes acreditados; al equipo de salud que la requiera para la atención; a autoridades competentes en ejercicio de funciones legales u orden judicial; a entidades del sistema de salud y responsables de pago cuando exista habilitación legal o contractual; y a terceros autorizados por el titular o la ley.</p>
+<p>La historia clínica está sometida a reserva. Ser familiar, acompañante o contacto de emergencia no otorga por sí solo acceso irrestricto. Antes de entregar información se verificará identidad, legitimación, finalidad y alcance.</p>
+<h4>13. ENCARGADOS, TRANSMISIÓN Y TRANSFERENCIA</h4>
+<p>Los proveedores de software, almacenamiento, soporte, archivo, call center, videovigilancia y otros que traten datos por cuenta de MEDICCOL deberán tener contrato o cláusulas de transmisión que definan alcance, finalidades, instrucciones, confidencialidad, seguridad, atención de derechos, incidentes, subencargados, devolución o eliminación y auditoría. La transferencia a otro responsable y los flujos internacionales cumplirán las condiciones y restricciones legales. Se mantendrá inventario de terceros, datos, finalidades y ubicación de almacenamiento.</p>
+<h4>14. VIDEOVIGILANCIA</h4>
+<p>La IPS podrá captar imágenes en áreas comunes y de circulación debidamente señalizadas para seguridad de personas y bienes, prevención y verificación de incidentes. Antes del ingreso se instalarán avisos visibles que identifiquen a MEDICCOL, indiquen la finalidad, informen dónde consultar la política y señalen el canal de ejercicio de derechos. La política completa estará disponible en https://drive.google.com/file/d/12ZixhN6tR1zUXsXMc9BYS0mi4lQNMUZx/view?usp=drive_link</p>
+<p>La instalación será necesaria y proporcional. Se evitarán zonas de intimidad reforzada, en particular baños, vestidores, consultorios y espacios de atención clínica individual. No se grabará audio como regla ordinaria. El acceso, reproducción y entrega se limitarán a personal autorizado y se registrarán. Las grabaciones no se compartirán por WhatsApp, redes sociales ni dispositivos personales.</p>
+<p>Las imágenes se conservarán normalmente por un máximo de noventa (90) días como parámetro institucional de referencia, salvo que una justificación documentada de necesidad y proporcionalidad determine un plazo menor. Si una grabación es soporte de queja, reclamación, incidente o proceso judicial/administrativo, se preservará de forma segura hasta que finalice la actuación y se determine su disposición. La conservación no debe ser indefinida ni superar lo necesario.</p>
+<p>Si un proveedor administra o almacena imágenes, actuará como encargado bajo contrato de transmisión, instrucciones de MEDICCOL y controles de seguridad.</p>
+<h4>15. CONSERVACIÓN, ARCHIVO Y SUPRESIÓN</h4>
+<p>Los datos se conservarán durante el tiempo necesario para las finalidades y obligaciones legales, contractuales, contables, laborales y sanitarias. La supresión se hará de forma segura cuando no exista deber de conservación.</p>
+<p>Las historias clínicas se conservarán como mínimo quince (15) años desde la última atención: cinco (5) años en archivo de gestión y diez (10) años en archivo central, sin perjuicio de plazos especiales y reglas para víctimas de violaciones de derechos humanos o procesos por delitos de lesa humanidad. La solicitud de supresión no elimina automáticamente una historia clínica que deba conservarse por ley.</p>
+<p>Las demás bases de datos tendrán periodos documentados según finalidad y tabla de retención aplicable. Las grabaciones se rigen por el numeral de videovigilancia y no por el plazo de historia clínica.</p>
+<h4>16. SEGURIDAD Y CONFIDENCIALIDAD</h4>
+<p>Perfiles de acceso por rol y mínimo privilegio.</p>
+<p>Credenciales individuales; prohibido compartir usuarios y contraseñas.</p>
+<p>Bloqueo de sesiones y protección de estaciones y dispositivos.</p>
+<p>Control físico de archivos, servidores, grabadores y áreas restringidas.</p>
+<p>Copias de respaldo, recuperación y protección contra software malicioso.</p>
+<p>Canales institucionales autorizados para transmitir datos; verificación de destinatarios.</p>
+<p>Prohibición de usar cuentas personales o aplicaciones no aprobadas para compartir historias clínicas o grabaciones.</p>
+<p>Compromisos de confidencialidad y capacitación periódica.</p>
+<p>Revisión periódica de permisos, registros de acceso, proveedores y controles.</p>
+<h4>17. INCIDENTES DE SEGURIDAD</h4>
+<p>Toda pérdida, envío equivocado, acceso no autorizado, divulgación, alteración, destrucción o exposición deberá reportarse inmediatamente a la Dirección Operativa de la insitución. MEDICCOL contendrá el riesgo, preservará evidencia, identificará titulares y datos afectados, evaluará impacto, documentará causas y medidas, y realizará notificaciones a autoridades y titulares cuando sean legalmente exigibles. Se implementarán acciones correctivas y seguimiento.</p>
+<h4>18. CONSULTAS Y RECLAMOS</h4>
+<p>Canales: mediccolipssas@gmail.com, CALLE 65 A N 23B - 115, 8869030. La solicitud identificará al titular, describirá lo pedido y señalará medio de respuesta. Se podrá verificar identidad y representación de manera razonable.</p>
+<h4>18.1 Consultas</h4>
+<p>Se resolverán en máximo diez (10) días hábiles desde su recibo. Si no es posible, se informará antes del vencimiento y se indicará nueva fecha que no supere cinco (5) días hábiles adicionales.</p>
+<h4>18.2 Reclamos</h4>
+<p>Se resolverán en máximo quince (15) días hábiles contados desde el día siguiente al recibo. Si no es posible, se informará antes del vencimiento y se indicará nueva fecha que no supere ocho (8) días hábiles adicionales. Si está incompleto, se requerirá dentro de los cinco (5) días hábiles siguientes para subsanar. Transcurridos dos (2) meses desde el requerimiento sin respuesta, se entenderá desistido. Recibido completo, se incluirá la leyenda &#x27;reclamo en trámite&#x27; en la base correspondiente. Si MEDICCOL no es competente, trasladará al competente dentro del término legal e informará al titular.</p>
+<h4>18.3 Contenido mínimo</h4>
+<p>Nombre e identificación del titular y, si aplica, representante.</p>
+<p>Descripción de la solicitud o hechos.</p>
+<p>Canal para recibir respuesta.</p>
+<p>Soportes de representación o legitimación, cuando sean necesarios.</p>
+<p>Documentos de soporte pertinentes.</p>
+<p>No se exigirá firma manuscrita cuando la identidad y legitimación puedan verificarse por otro medio. No se solicitarán documentos que ya reposen en MEDICCOL, salvo necesidad de verificación.</p>
+<h4>19. REVOCATORIA Y SUPRESIÓN</h4>
+<p>Se evaluará la solicitud frente a finalidades, deberes legales de conservación, reserva de historia clínica y derechos de terceros. Cuando no proceda, se explicarán las razones y se mantendrá la información con acceso restringido para los fines que justifican su conservación.</p>
+<h4>20. DEBERES DE MEDICCOL</h4>
+<p>Garantizar el ejercicio de derechos de titulares.</p>
+<p>Solicitar y conservar prueba de autorización cuando aplique.</p>
+<p>Informar finalidades y derechos.</p>
+<p>Proteger los datos con medidas adecuadas.</p>
+<p>Actualizar y rectificar datos y comunicar novedades a encargados.</p>
+<p>Atender consultas y reclamos dentro de términos.</p>
+<p>Exigir cumplimiento a encargados y proveedores.</p>
+<p>Prevenir, detectar, reportar y gestionar incidentes.</p>
+<p>Conservar evidencia de cumplimiento y atender autoridades.</p>
+<p>Proteger la reserva de historia clínica.</p>
+<h4>21. DEBERES DE COLABORADORES Y TERCEROS</h4>
+<p>Usar datos solo para funciones autorizadas.</p>
+<p>No consultar historias clínicas ni grabaciones por curiosidad.</p>
+<p>No divulgar, fotografiar, descargar o compartir información por canales no autorizados.</p>
+<p>Verificar identidad y legitimación de solicitantes.</p>
+<p>Reportar incidentes inmediatamente.</p>
+<p>Devolver o eliminar información al terminar el vínculo según instrucciones y deberes de conservación.</p>
+<p>Mantener reserva incluso después de terminar la relación.</p>
+<h4>22. REGISTRO NACIONAL DE BASES DE DATOS</h4>
+<p>MEDICCOL verificará si está obligada a inscribir bases en el Registro Nacional de Bases de Datos según su naturaleza y activos totales y cumplirá las actualizaciones cuando corresponda. La eventual no obligación de inscripción no la exime de las demás obligaciones de la Ley 1581 de 2012.</p>
+<h4>23. RESPONSABILIDAD DEMOSTRADA, CAPACITACIÓN Y AUDITORÍA</h4>
+<p>La IPS mantendrá inventario de bases y flujos, matriz de riesgos, responsables, controles, capacitación, revisión de proveedores, registro de incidentes y seguimiento a derechos. La política se revisará al menos anualmente y ante cambios normativos, tecnológicos u operativos relevantes.</p>
+<h4>24. PUBLICACIÓN, VIGENCIA Y CAMBIOS</h4>
+<p>La política se aprobará por la Dirección Operativa, se pondrá a disposición de titulares en https://drive.google.com/file/d/12ZixhN6tR1zUXsXMc9BYS0mi4lQNMUZx/view?usp=drive_link y regirá desde el 5 de noviembre de 2026. Los cambios sustanciales se comunicarán por medios idóneos antes de su implementación cuando corresponda. Sustituye la versión anterior GT-PO002 versión 01.</p>
+<h4>25. REFERENCIAS</h4>
+<p>Ley 1581 de 2012 y Decreto 1074 de 2015.</p>
+<p>Resolución 1995 de 1999 y Resolución 839 de 2017.</p>
+<p>Guía de la SIC para la Protección de Datos Personales en Sistemas de Videovigilancia.</p>
+<p>Instrucciones y conceptos vigentes de la Superintendencia de Industria y Comercio.</p></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const heart='<svg width="22" height="22" viewBox="0 0 24 24" fill="#32BCE1" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>';
+
+// cinta
+const cinta=['Salud mental','Adicciones','Familia','Hospital Día','Programa SANA','Prevención de recaída','Transformación humana'];
+$('cinta').innerHTML=[...cinta,...cinta].map(t=>`<span>${t}${heart}</span>`).join('');
+
+// menú
+const bg=$('burger'),mm=$('mmenu');
+bg.addEventListener('click',()=>{const o=mm.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList.remove('open');bg.setAttribute('aria-expanded','false')}));
+const navA=[...document.querySelectorAll('nav.m a')];
+const onScroll=()=>{let act='';navA.forEach(a=>{const el=document.querySelector(a.getAttribute('href'));if(el&&el.getBoundingClientRect().top<160)act=a.getAttribute('href')});navA.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===act))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// niveles SMATH
+const NIV=[
+{id:'bajo',t:'Riesgo bajo',m:'3',p:'Programa Ambulatorio',sm:'Persona consciente, sin alteraciones mentales significativas, con rasgos de personalidad de riesgo o síntomas de inicio de una patología mental.',ad:'Consumo en etapa de uso, con posible dependencia psicológica y sin síntomas físicos ni psicológicos de riesgo para su vida o la de otros.'},
+{id:'medio',t:'Riesgo medio',m:'6',p:'Programa Ambulatorio',sm:'Síntomas de patología mental moderada, con pérdida de funcionalidad en lo psicológico, social, familiar, educativo o laboral.',ad:'Consumo en etapa de abuso, con síntomas de trastorno dual, alteraciones mentales moderadas asociadas y dependencia a la sustancia, sin riesgo para su vida o la de otros.'},
+{id:'alto',t:'Riesgo alto',m:'8',p:'Programa Ambulatorio',sm:'Patología recurrente grave, descompensación o alteraciones psicóticas. Quien requiere hospitalización regresa al programa una vez estabilizado.',ad:'Consumo crónico de una o varias sustancias, con alteraciones psicóticas de base, inducidas o asociadas. Si requiere desintoxicación, regresa al programa para su intervención.'},
+{id:'hd',t:'Hospital Día',m:'8',p:'Internación parcial · 4 horas diarias',sm:'Patología dual: consumo crónico con trastornos mentales o alteraciones psicóticas de base, inducidas o asociadas.',ad:'Dependencia física o psicológica crónica a una o varias sustancias, riesgo para sí mismo o de sobredosis, o dificultad para manejar su medicación.'}];
+let cur='bajo';
+const drawNiv=()=>{
+$('tabs').innerHTML=NIV.map(n=>`<button type="button" role="tab" class="tab" id="t-${n.id}" aria-selected="${n.id===cur}" aria-controls="panel"><span>${n.t}</span><small>${n.m} meses</small></button>`).join('');
+const n=NIV.find(x=>x.id===cur);
+$('panel').setAttribute('aria-labelledby','t-'+n.id);
+$('panel').innerHTML=`<p class="kick" style="margin:0">${n.p}</p><div class="dur"><b>${n.m} meses</b><span>de acompañamiento · ${n.t.toLowerCase()}</span></div>
+<div class="crit"><div><h4>En salud mental</h4><p>${n.sm}</p></div><div><h4>En adicciones</h4><p>${n.ad}</p></div></div>
+<p class="nota">La frecuencia de las atenciones se acuerda con la coordinación según cada caso. Al terminar, sigues 12 meses en prevención de recaída.</p>`;
+$('tabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{cur=b.id.slice(2);drawNiv();$('t-'+cur).focus()}));
+};
+drawNiv();
+$('tabs').addEventListener('keydown',e=>{if(!/Arrow(Up|Down|Left|Right)/.test(e.key))return;e.preventDefault();const i=NIV.findIndex(x=>x.id===cur),d=/Down|Right/.test(e.key)?1:-1;cur=NIV[(i+d+NIV.length)%NIV.length].id;drawNiv();$('t-'+cur).focus()});
+
+// equipo y temas
+$('equipo').innerHTML=['Psiquiatría','Medicina general','Psicología especializada en consumo','Terapia de familia','Trabajo social','Enfermería','Terapia ocupacional','Química farmacéutica','Yoga','Entrenamiento físico'].map(t=>`<span>${t}</span>`).join('');
+$('temas').innerHTML=['Procesos de duelo','Ansiedad y estrés','Regulación emocional','Crisis vitales','Autoestima y relaciones','Agotamiento emocional','Adaptación a cambios','Escuelas de padres'].map(t=>`<span>${t}</span>`).join('');
+
+// sedes
+const SEDES=[
+{c:'Manizales',n:'Sede Palmas',d:'Calle 58 # 24-41',h:'170010214804',wa:'573128552589',q:'Calle 58 # 24-41, Manizales, Caldas'},
+{c:'Manizales',n:'Sede Guayacanes',d:'Calle 65A # 23B-115',h:'170010214801',wa:'573128552589',q:'Calle 65A # 23B-115, Manizales, Caldas'},
+{c:'Armenia',n:'Sede Armenia',d:'Calle 1 Norte # 14-37',h:'630010213801',wa:'573052896394',q:'Calle 1 Norte # 14-37, Armenia, Quindío'}];
+const mapa=(i)=>`<svg class="bgm" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="190" fill="currentColor" opacity="0"/>
+<g stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round" opacity=".95"><path d="M-10 ${60+i*12} C120 ${40+i*10} 240 ${120-i*8} 410 ${90+i*6}"/><path d="M${120+i*40} -10 L${150+i*30} 200"/></g>
+<g stroke="#fff" stroke-width="6" fill="none" opacity=".7"><path d="M-10 150 L410 ${130+i*10}"/><path d="M${280-i*30} -10 L${300-i*20} 200"/><path d="M40 -10 L${70+i*10} 200"/></g>
+<circle cx="${330-i*60}" cy="40" r="26" fill="#32BCE1" opacity=".35"/><rect x="${20+i*30}" y="104" width="64" height="34" rx="8" fill="#32BCE1" opacity=".25"/></svg>
+<svg class="pin" width="44" height="56" viewBox="0 0 44 56" aria-hidden="true"><path d="M22 2C11 2 2 11 2 22c0 15 20 32 20 32s20-17 20-32C42 11 33 2 22 2z" fill="#B0105F" stroke="#fff" stroke-width="3"/><circle cx="22" cy="22" r="7" fill="#fff"/></svg>`;
+$('lsedes').innerHTML=SEDES.map((s,i)=>`<article class="sede"><div class="mapa">${mapa(i)}</div><div class="in"><span class="ciu">${s.c}</span><h3>${s.n}</h3><span class="dir">${s.d}</span><span class="hab">Código de habilitación ${s.h}</span>
+<div class="bt"><a class="btn p" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.q)}">Cómo llegar</a><a class="btn l" href="https://wa.me/${s.wa}">WhatsApp</a></div></div></article>`).join('');
+
+// FAQ
+const FAQ=[
+{id:'g',l:'Sobre Mediccol',i:[
+['¿Qué es MEDICCOL IPS?','MEDICCOL IPS es una institución prestadora de servicios de salud enfocada en la atención integral en salud mental y el abordaje de problemáticas relacionadas con el consumo de sustancias psicoactivas, mediante un modelo de atención humanizado y transdisciplinario.'],
+['¿Qué servicios ofrece MEDICCOL IPS?','Contamos con el Programa Ambulatorio y Hospital Día, en los cuales se brindan servicios de psiquiatría, psicología, trabajo social, terapia familiar, medicina general y enfermería, orientados al acompañamiento integral de nuestros usuarios. También contamos con el Programa SANA para particulares.'],
+['¿En qué ciudades tiene presencia MEDICCOL IPS?','MEDICCOL cuenta con sedes de atención en Manizales y Armenia. Puedes consultar nuestras sedes, direcciones y canales de contacto en esta página.'],
+['¿MEDICCOL atiende únicamente a personas con problemas de consumo de sustancias?','No. Nuestra atención está dirigida a personas que requieren acompañamiento en salud mental, incluyendo diferentes situaciones emocionales, psicológicas y psiquiátricas, así como problemáticas relacionadas con el consumo de sustancias psicoactivas.']]},
+{id:'a',l:'Acceso y citas',i:[
+['¿Cómo puedo acceder a los servicios de MEDICCOL IPS?','Puedes comunicarte con nuestros canales institucionales de atención para recibir orientación sobre el proceso de ingreso, la disponibilidad de servicios y los requisitos de acceso, de acuerdo con tu asegurador y las condiciones de atención.'],
+['¿Necesito autorización para recibir atención?','Los requisitos dependen del asegurador, el servicio solicitado y las condiciones de contratación. Nuestro equipo puede orientarte sobre los documentos y autorizaciones necesarios.'],
+['¿Cómo puedo solicitar, confirmar o cancelar una cita?','Puedes realizar estos trámites a través de nuestros canales institucionales de atención. Te recomendamos informar oportunamente cuando no puedas asistir, para facilitar la reorganización de la agenda.'],
+['¿Qué documentos debo presentar para mi primera consulta?','Generalmente se solicita el documento de identidad, la orden médica cuando corresponda y los documentos relacionados con el proceso de atención. Los requisitos específicos te los informamos al momento de programar la cita.'],
+['¿Puedo asistir a una consulta acompañado de un familiar?','Sí. La participación de familiares o personas significativas puede ser importante para el proceso de atención, siempre respetando la autonomía, la confidencialidad y la voluntad del usuario, así como las condiciones clínicas de cada caso.']]},
+{id:'p',l:'Programas de atención',i:[
+['¿Qué es el Programa Ambulatorio?','Es una modalidad de atención que permite al usuario recibir acompañamiento por parte del equipo interdisciplinario sin requerir hospitalización, mediante consultas, intervenciones individuales y grupales, y seguimiento de acuerdo con sus necesidades.'],
+['¿Qué es el Programa Hospital Día?','Es una modalidad de atención que ofrece un acompañamiento terapéutico estructurado durante la jornada establecida por la institución, con intervención interdisciplinaria y actividades orientadas al fortalecimiento de habilidades, el bienestar y la recuperación, mediante consultas, intervenciones individuales y grupales, y seguimiento de acuerdo con sus necesidades.'],
+['¿Cuál es la diferencia entre el Programa Ambulatorio y Hospital Día?','El Programa Ambulatorio se desarrolla mediante consultas individuales y grupales y seguimientos programados, mientras que Hospital Día contempla una mayor intensidad de acompañamiento terapéutico durante la jornada, según la valoración y el plan de atención individual.'],
+['¿Cómo se determina qué programa necesita un usuario?','La definición del programa se realiza a partir de la valoración inicial por parte del equipo asistencial, teniendo en cuenta las necesidades individuales y las condiciones clínicas de cada persona.'],
+['¿La familia puede participar en el proceso terapéutico?','Sí. La participación familiar es un componente importante del acompañamiento integral. A través de intervenciones y espacios de orientación se busca fortalecer las redes de apoyo y promover entornos favorables para el bienestar del usuario.']]},
+{id:'s',l:'Programa SANA',i:[
+['¿Qué es el Programa SANA?','Es una iniciativa institucional de Mediccol IPS que integra acompañamiento clínico, intervención emocional y procesos terapéuticos orientados al bienestar psicológico de las personas, sus vínculos y sus contextos.'],
+['¿A quién está dirigido?','A niños, niñas, adolescentes, adultos y adultos mayores que buscan acompañamiento de forma particular, y a empresas e instituciones que quieren cuidar la salud mental de sus colaboradores.'],
+['¿Qué temas acompañan?','Procesos de duelo, ansiedad y estrés, regulación emocional, crisis vitales, autoestima y relaciones, agotamiento emocional y adaptación a cambios, entre otros.'],
+['¿La atención puede ser virtual?','Sí. Desarrollamos procesos en modalidad presencial y virtual.'],
+['¿Cómo agendo en SANA?','Escríbenos al WhatsApp del Programa SANA, +57 312 281 2428, y te orientamos sobre la valoración inicial.']]},
+{id:'d',l:'Derechos de los usuarios',i:[
+['¿Cuáles son mis derechos como usuario de MEDICCOL IPS?','Tienes derecho a recibir atención digna, respetuosa, oportuna y segura; a conocer la información relacionada con tu atención; a la confidencialidad de tus datos y de tu historia clínica; y a participar en las decisiones sobre tu proceso de atención.'],
+['¿Cómo puedo presentar una petición, queja, reclamo, sugerencia o felicitación?','Puedes hacerlo a través de nuestros canales de Atención al Usuario (SIAU), al correo mediccolsiau@gmail.com, donde recibirás orientación sobre el proceso de radicación y el seguimiento de tu solicitud.'],
+['¿MEDICCOL garantiza la confidencialidad de la información de sus usuarios?','Sí. MEDICCOL protege la información personal y clínica de sus usuarios, de conformidad con las disposiciones legales vigentes y las políticas institucionales de tratamiento de datos personales y confidencialidad.'],
+['¿Puedo solicitar una copia de mi historia clínica?','Sí. Puedes solicitarla mediante los canales institucionales establecidos, cumpliendo los requisitos de identificación y verificación correspondientes, de acuerdo con la normatividad vigente.']]}];
+let fc='g';
+const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const drawFaq=()=>{
+const q=norm($('fbus').value.trim());
+$('fcats').innerHTML=FAQ.map(c=>`<button type="button" role="tab" class="tab" data-c="${c.id}" aria-selected="${!q&&c.id===fc}"><span>${c.l}</span><small>${c.i.length}</small></button>`).join('');
+$('fcats').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{fc=b.dataset.c;$('fbus').value='';drawFaq()}));
+let list=[];
+if(q){FAQ.forEach(c=>c.i.forEach(x=>{if(norm(x[0]+' '+x[1]).includes(q))list.push([c.l,...x])}))}
+else{const c=FAQ.find(k=>k.id===fc);list=c.i.map(x=>['',...x])}
+$('ftit').textContent=q?(list.length+(list.length===1?' resultado':' resultados')):FAQ.find(k=>k.id===fc).l;
+$('flist').innerHTML=list.length?list.map((x,i)=>`<details${!q&&i===0?' open':''}><summary><span>${x[0]?`<small>${esc(x[0])}</small>`:''}${esc(x[1])}</span></summary><p>${esc(x[2])}</p></details>`).join(''):'<details open><summary>No encontramos esa pregunta</summary><p>Prueba con otra palabra o escríbenos desde el formulario de contacto.</p></details>';
+};
+$('fbus').addEventListener('input',drawFaq);drawFaq();
+
+// diálogos
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=$(b.dataset.open);if(d.showModal)d.showModal();else d.setAttribute('open','')}));
+document.querySelectorAll('dialog').forEach(d=>{d.querySelector('[data-close]').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})});
+
+// formulario
+const serv=$('f-serv'),sede=$('f-sede');
+serv.addEventListener('change',()=>{sede.disabled=serv.selectedIndex===1});
+$('fcita').addEventListener('submit',e=>{
+e.preventDefault();
+const n=$('f-nombre').value.trim(),c=$('f-cel').value.trim(),m=$('fmsg');
+if(!n||!c||!$('f-ok').checked){m.textContent='Escribe tu nombre y tu celular, y acepta la política de datos para continuar.';m.className='msg err';return}
+const sana=serv.selectedIndex===1;
+const num=sana?'573122812428':(sede.value==='armenia'?'573052896394':'573128552589');
+const txt=`Hola, soy ${n}. Quiero: ${serv.value}.${sana?'':' Sede: '+sede.options[sede.selectedIndex].text+'.'} Asegurador: ${$('f-aseg').value}. La atención es para: ${$('f-para').value.toLowerCase()}. Celular: ${c}.${$('f-msg').value.trim()?' Mensaje: '+$('f-msg').value.trim():''}`;
+const url='https://wa.me/'+num+'?text='+encodeURIComponent(txt);
+m.className='msg';m.innerHTML='Listo. Si WhatsApp no se abrió, <a href="'+url+'">toca aquí para enviar tu mensaje</a>.';
+const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
