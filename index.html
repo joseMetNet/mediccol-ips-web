@@ -14,7 +14,7 @@
 --fu:light-dark(#B0105F,#F06AAE);--fu2:#EB268F;--ci:#32BCE1;--ciD:light-dark(#0A6E90,#7FD6F0);--rosa:light-dark(#FDE3EF,#3A1E2D);--celeste:light-dark(#DDF3FB,#16313B);--dark:#2A2A30}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:136px}
 html,body{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Open Sans',system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.h{font-family:Urbanist,'Open Sans',sans-serif;letter-spacing:-.02em;margin:0}
@@ -46,7 +46,9 @@ section{padding:96px 0}
 .top .w{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
 .top a{color:#E9E6EA;text-decoration:none;margin-left:18px}.top a:first-child{margin-left:0}
 /* encabezado */
-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.fixhead{position:sticky;top:0;z-index:50;box-shadow:0 1px 0 var(--line)}
+.fixhead.sc{box-shadow:0 10px 30px rgba(42,42,48,.12)}
+header{position:relative;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
 .logo img{height:50px;width:auto}
 .logo .b{display:none}
@@ -59,37 +61,49 @@ nav.m a:hover,nav.m a.on{background:var(--rosa);color:var(--fu)}
 #mmenu{display:none;flex-direction:column;padding:6px 24px 18px;border-top:1px solid var(--line)}
 #mmenu a{padding:14px 2px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:17px}
 #mmenu.open{display:flex}
+@media (max-width:700px){.top{font-size:12px}.top .w>span:last-child{display:none}.top .w{justify-content:center;text-align:center;padding-top:6px;padding-bottom:6px}html{scroll-padding-top:150px}}
 @media (max-width:980px){nav.m{display:none}.burger{display:inline-flex;align-items:center;justify-content:center}.hcta{display:none}}
 
-/* hero */
-.hero{padding:44px 0 100px;position:relative;overflow:hidden}
-.hero .w{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
-.hero .tx{flex:1.1 1 440px}
-.hero h1{font-size:clamp(50px,7vw,86px);line-height:.96;font-weight:800;letter-spacing:-.035em;margin-bottom:26px}
+/* hero con video */
+.hero{position:relative;overflow:hidden;min-height:min(calc(100svh - 120px),780px);display:flex;align-items:center;padding:56px 0 120px;isolation:isolate}
+.hero .vbox{position:absolute;top:0;right:0;bottom:0;width:64%;z-index:-1;-webkit-mask:linear-gradient(90deg,transparent 0,#000 34%);mask:linear-gradient(90deg,transparent 0,#000 34%)}
+.hero video,.hero .vbox img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.hero .vbox::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,color-mix(in srgb,var(--bg) 70%,transparent) 0,transparent 30%)}
+.hero .glow{position:absolute;z-index:-2;left:-160px;top:-120px;width:520px;height:520px;background:var(--rosa);opacity:.9}
+.hero .glow2{position:absolute;z-index:-2;left:30%;bottom:-200px;width:420px;height:420px;background:var(--celeste);opacity:.8;animation-delay:-7s}
+.hero .w{position:relative;width:100%}
+.hero .tx{max-width:600px}
+.hero h1{font-size:clamp(48px,6.4vw,84px);line-height:.96;font-weight:800;letter-spacing:-.035em;margin-bottom:24px}
 .hero h1 span{color:var(--fu)}
-.hero p.lead{font-size:19px;margin:0 0 32px}
+.hero p.lead{font-size:19px;margin:0 0 30px;max-width:520px}
 .acts{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-.crisis{display:flex;gap:14px;align-items:center;margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 18px;max-width:520px}
+.crisis{display:flex;gap:14px;align-items:center;margin-top:30px;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:20px;padding:14px 18px;max-width:520px}
 .crisis b{display:block;font-family:Urbanist,sans-serif;font-size:17px}
 .crisis small{color:var(--soft);font-size:14px}
 .dot{width:12px;height:12px;border-radius:50%;background:#1FB56B;flex:none;box-shadow:0 0 0 6px rgba(31,181,107,.18)}
-.art{flex:1 1 420px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;position:relative;z-index:0}
-.art .b1{position:absolute;left:-70px;top:-50px;width:340px;height:340px;background:var(--ci);opacity:.85;z-index:-1}
-.art .b2{position:absolute;right:-60px;bottom:-60px;width:300px;height:300px;background:var(--fu2);opacity:.9;z-index:-1;animation-delay:-6s}
-.art .ring{position:absolute;right:-30px;top:-34px;width:120px;height:120px;border-radius:50%;border:3px dashed var(--ink);opacity:.35;z-index:-1;animation:spin 30s linear infinite}
-.ph{overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(42,42,48,.22)}
-.ph img{width:100%;height:100%;object-fit:cover}
-.ph.big{grid-row:span 2;border-radius:240px 240px 32px 32px;height:540px}
-.ph.sm{border-radius:32px;height:262px;animation-delay:-2s}
-.stat{border-radius:32px;height:262px;background:linear-gradient(150deg,#5ED0EE,#1FA6CF);padding:26px;display:flex;flex-direction:column;justify-content:flex-end;color:#0E2B36;animation-delay:-4s;box-shadow:0 30px 60px rgba(31,166,207,.35)}
-.stat .n{font-family:Urbanist,sans-serif;font-size:58px;font-weight:800;line-height:1}
-.stat p{margin:8px 0 0;font-size:15px;font-weight:600;line-height:1.4}
-.stk{position:absolute;z-index:3;border-radius:999px;padding:10px 18px;font:800 14px Urbanist,sans-serif;box-shadow:0 12px 26px rgba(42,42,48,.2)}
-.stk.a{left:-22px;top:70px;background:#fff;color:#2A2A30;border:2px solid #2A2A30;transform:rotate(-7deg)}
-.stk.b{left:24px;bottom:-16px;background:#2A2A30;color:#fff;transform:rotate(6deg)}
-.seal{position:absolute;left:calc(50% - 74px);top:200px;width:148px;height:148px;z-index:2;border-radius:50%;background:#2A2A30;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px rgba(42,42,48,.25)}
-.seal svg.t{position:absolute;inset:0;animation:spin 18s linear infinite}
-@media (max-width:600px){.ph.big{height:400px}.ph.sm,.stat{height:192px}.stat .n{font-size:44px}.seal{display:none}.stk.a{left:0}}
+.hfl{position:absolute;z-index:2}
+.stk{border-radius:999px;padding:10px 18px;font:800 14px Urbanist,sans-serif;box-shadow:0 12px 26px rgba(42,42,48,.2);white-space:nowrap}
+.stk.a{right:34%;top:16%;background:#fff;color:#2A2A30;border:2px solid #2A2A30;transform:rotate(-7deg)}
+.stk.b{right:4%;top:36%;background:#2A2A30;color:#fff;transform:rotate(6deg)}
+.hstat{left:52%;bottom:150px;width:230px;border-radius:28px;background:linear-gradient(150deg,#5ED0EE,#1FA6CF);padding:22px 24px;color:#0E2B36;box-shadow:0 30px 60px rgba(31,166,207,.35)}
+.hstat .n{font-family:Urbanist,sans-serif;font-size:52px;font-weight:800;line-height:1}
+.hstat p{margin:6px 0 0;font-size:14px;font-weight:600;line-height:1.4}
+.seal{right:5%;top:9%;width:128px;height:128px;border-radius:50%;background:#2A2A30;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px rgba(42,42,48,.25)}
+.seal svg.t{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
+.vplay{position:absolute;z-index:3;right:30px;bottom:190px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(42,42,48,.72);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.vplay:focus-visible{outline:3px solid var(--ci);outline-offset:3px}
+.vplay .pl{display:none}.vplay.off .pa{display:none}.vplay.off .pl{display:block}
+@media (max-width:1100px){.stk.a{right:40%}.seal{display:none}.hstat{left:auto;right:4%}.vplay{top:24px;bottom:auto}}
+@media (max-width:900px){
+.hero{display:block;min-height:0;padding:0 0 110px}
+.hero .vbox{position:relative;width:100%;height:min(108vw,520px);-webkit-mask:linear-gradient(0deg,transparent 0,#000 30%);mask:linear-gradient(0deg,transparent 0,#000 30%)}
+.hero .vbox::after{display:none}
+.hero video,.hero .vbox img{object-position:50% 18%}
+.hero .w{margin-top:-70px}
+.stk.a{right:auto;left:16px;top:24px}.stk.b{right:16px;top:auto;bottom:auto;top:min(78vw,380px)}
+.hstat{display:none}.vplay{top:16px;right:16px;bottom:auto}
+.hero .glow{top:auto;bottom:-120px}
+}
 
 /* convenios */
 .conv{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0}
@@ -285,6 +299,7 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 </head>
 <body id="top">
 
+<div class="fixhead">
 <div class="top"><div class="w">
 <span>Lun · Mié · Jue 8:00 a 12:00 y 2:00 a 6:00 &nbsp;·&nbsp; Mar · Vie 7:00 a 12:00 y 2:00 a 6:00</span>
 <span><a href="#pqrsf">PQRSF</a><button class="lk" data-open="dlg-derechos" style="background:none;border:0;color:#E9E6EA;font:inherit;cursor:pointer;margin-left:18px;padding:0">Derechos y deberes</button><a href="https://www.instagram.com/mediccolips/">Instagram</a></span>
@@ -305,30 +320,31 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 <a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#modelo">Modelo SMATH</a><a href="#sana">Programa SANA</a><a href="#preguntas">Preguntas</a><a href="#sedes">Sedes</a><a href="#contacto">Agendar valoración</a>
 </nav>
 </header>
+</div>
 
 <main>
 <section class="hero">
+<div class="blob glow" aria-hidden="true"></div><div class="blob glow2" aria-hidden="true"></div>
+<div class="vbox">
+<video id="hvid" autoplay muted loop playsinline preload="auto" poster="vid/hero-poster.jpg" aria-label="Profesional de Mediccol IPS dando la bienvenida"><source src="vid/hero.mp4" type="video/mp4"></video>
+</div>
+<button class="vplay" id="vplay" type="button" aria-label="Pausar video"><svg class="pa" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="pl" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
+<div class="hfl stk a up" style="animation-delay:.5s">Atención humanizada</div>
+<div class="hfl stk b up" style="animation-delay:.65s">Modelo transdisciplinario</div>
+<div class="hfl seal" aria-hidden="true">
+<svg class="t" viewBox="0 0 148 148"><defs><path id="cir" d="M74 74 m-54 0 a54 54 0 1 1 108 0 a54 54 0 1 1 -108 0"/></defs><text fill="#fff" style="font:700 12.5px Urbanist,sans-serif;letter-spacing:3.4px"><textPath href="#cir">SANAR EN FAMILIA · CRECER EN COMUNIDAD ·</textPath></text></svg>
+<svg width="34" height="34" viewBox="0 0 24 24" fill="#EB268F"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+</div>
+<div class="hfl hstat up" style="animation-delay:.8s"><div class="n">+20</div><p>años de experiencia del equipo acompañando procesos de adicción</p></div>
 <div class="w">
 <div class="tx">
 <h1 class="up">Sanar en familia.<br><span>Crecer</span> en comunidad.</h1>
 <p class="lead up" style="animation-delay:.15s">En Mediccol IPS acompañamos a las personas y a sus familias en salud mental y adicciones, con un modelo de atención humanizado y transdisciplinario.</p>
-<div class="acts">
+<div class="acts up" style="animation-delay:.3s">
 <a href="#contacto" class="btn p">Agendar una valoración</a>
 <a href="#modelo" style="font-weight:700;color:var(--ink);padding:14px 8px">Ver cómo trabajamos →</a>
 </div>
-<div class="crisis"><span class="dot" aria-hidden="true"></span><div><b>Nunca estás solo</b><small>Nuestros usuarios cuentan con acompañamiento en crisis las 24 horas, los 7 días de la semana, con un profesional en salud mental.</small></div></div>
-</div>
-<div class="art" aria-label="Equipo de Mediccol">
-<div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
-<div class="stk a">Atención humanizada</div>
-<div class="stk b">Modelo transdisciplinario</div>
-<div class="seal" aria-hidden="true">
-<svg class="t" viewBox="0 0 148 148" width="148" height="148"><defs><path id="cir" d="M74 74 m-54 0 a54 54 0 1 1 108 0 a54 54 0 1 1 -108 0"/></defs><text fill="#fff" style="font:700 12.5px Urbanist,sans-serif;letter-spacing:3.4px"><textPath href="#cir">SANAR EN FAMILIA · CRECER EN COMUNIDAD ·</textPath></text></svg>
-<svg width="40" height="40" viewBox="0 0 24 24" fill="#EB268F"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
-</div>
-<div class="ph big fl"><img src="img/foto-1.jpg" alt="Profesional de Mediccol IPS" style="object-position:35% center"></div>
-<div class="ph sm fl"><img src="img/foto-2.jpg" alt="Terapeuta de Mediccol IPS"></div>
-<div class="stat fl"><div class="n">+20</div><p>años de experiencia del equipo acompañando procesos de adicción</p></div>
+<div class="crisis up" style="animation-delay:.45s"><span class="dot" aria-hidden="true"></span><div><b>Nunca estás solo</b><small>Nuestros usuarios cuentan con acompañamiento en crisis las 24 horas, los 7 días de la semana, con un profesional en salud mental.</small></div></div>
 </div>
 </div>
 </section>
@@ -879,5 +895,13 @@ const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script>
+(function(){var v=document.getElementById('hvid'),b=document.getElementById('vplay'),h=document.querySelector('.fixhead');
+function set(p){b.classList.toggle('off',!p);b.setAttribute('aria-label',p?'Pausar video':'Reproducir video')}
+if(v&&b){if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();set(false)}
+b.addEventListener('click',function(){if(v.paused){v.play();set(true)}else{v.pause();set(false)}});
+v.addEventListener('play',function(){set(true)});v.addEventListener('pause',function(){set(false)})}
+if(h){var f=function(){h.classList.toggle('sc',scrollY>10)};addEventListener('scroll',f,{passive:true});f()}})();
+</script>
 </body>
 </html>
