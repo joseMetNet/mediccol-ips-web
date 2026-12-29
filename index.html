@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Urbanist:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#FFF8F4,#17151A);--card:light-dark(#fff,#221F26);--ink:light-dark(#2A2A30,#F3EEF1);--soft:light-dark(#55555E,#C9C3CC);--line:light-dark(#F0DCE5,#3A3440);
 --fu:light-dark(#B0105F,#F06AAE);--fu2:#EB268F;--ci:#32BCE1;--ciD:light-dark(#0A6E90,#7FD6F0);--rosa:light-dark(#FDE3EF,#3A1E2D);--celeste:light-dark(#DDF3FB,#16313B);--dark:#2A2A30}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -57,7 +57,6 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:20px
 .logo img{height:50px;width:auto}
 .logo .b{display:none}
 :root[data-theme=dark] .logo .c{display:none}:root[data-theme=dark] .logo .b{display:block}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo .c{display:none}:root:not([data-theme=light]) .logo .b{display:block}}
 nav.m{display:flex;gap:2px;font-weight:600;font-size:15px}
 nav.m a{color:var(--ink);text-decoration:none;padding:10px 13px;border-radius:999px}
 nav.m a:hover,nav.m a.on{background:var(--rosa);color:var(--fu)}
@@ -298,7 +297,6 @@ footer{background:var(--card);color:var(--soft);border-top:1px solid var(--line)
 footer .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px}
 footer img{height:56px;width:auto;margin-bottom:14px}
 footer .flb{display:none}:root[data-theme=dark] footer .flc{display:none}:root[data-theme=dark] footer .flb{display:block}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) footer .flc{display:none}:root:not([data-theme=light]) footer .flb{display:block}}
 footer h4{color:var(--ink);font:700 16px Urbanist,sans-serif;margin:0 0 12px}
 footer a,footer button.lk{color:var(--ink);text-decoration:none;display:block;margin:0 0 8px;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:left}
 footer a:hover,footer button.lk:hover{color:var(--fu);text-decoration:underline}
@@ -407,15 +405,15 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 <span class="pill">3, 6 u 8 meses según el riesgo</span>
 <h3>Programa Ambulatorio</h3>
 <p>Acompañamiento del equipo interdisciplinario sin hospitalización, con consultas, intervenciones individuales y grupales, y seguimiento según tus necesidades.</p>
-<ul><li>Psiquiatría, psicología y medicina general</li><li>Trabajo social, terapia familiar y enfermería</li><li>Tres niveles: riesgo bajo, medio y alto</li></ul>
+<ul><li>Psiquiatría y psicología</li><li>Trabajo social y terapia familiar</li><li>Entrenamiento en autocuidado e integración social y laboral</li><li>Tres niveles: riesgo bajo, medio y alto</li></ul>
 <a class="more" href="#modelo">Conocer los niveles →</a>
 </article>
 <article class="card c2">
 <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0A6E90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6M12 8v4M10 10h4"/></svg></div>
-<span class="pill">8 meses · 4 horas diarias</span>
+<span class="pill">8 meses de proceso</span>
 <h3>Hospital Día</h3>
 <p>Internación parcial con acompañamiento terapéutico estructurado durante la jornada y mayor intensidad de intervención, para quien más lo necesita.</p>
-<ul><li>20 horas a la semana</li><li>Medicamentos, laboratorios y terapias de grupo</li><li>Entrenamiento en autocuidado e integración social y laboral</li></ul>
+<ul><li>Psiquiatría, psicología y medicina general</li><li>Trabajo social, terapia familiar y enfermería</li><li>Entrenamiento en autocuidado e integración social y laboral</li></ul>
 <a class="more" href="#modelo" style="color:var(--ciD)">Ver cómo funciona →</a>
 </article>
 <article class="card c3">
@@ -831,7 +829,7 @@ const NIV=[
 {id:'bajo',t:'Riesgo bajo',m:'3',p:'Programa Ambulatorio',sm:'Persona consciente, sin alteraciones mentales significativas, con rasgos de personalidad de riesgo o síntomas de inicio de una patología mental.',ad:'Consumo en etapa de uso, con posible dependencia psicológica y sin síntomas físicos ni psicológicos de riesgo para su vida o la de otros.'},
 {id:'medio',t:'Riesgo medio',m:'6',p:'Programa Ambulatorio',sm:'Síntomas de patología mental moderada, con pérdida de funcionalidad en lo psicológico, social, familiar, educativo o laboral.',ad:'Consumo en etapa de abuso, con síntomas de trastorno dual, alteraciones mentales moderadas asociadas y dependencia a la sustancia, sin riesgo para su vida o la de otros.'},
 {id:'alto',t:'Riesgo alto',m:'8',p:'Programa Ambulatorio',sm:'Patología recurrente grave, descompensación o alteraciones psicóticas. Quien requiere hospitalización regresa al programa una vez estabilizado.',ad:'Consumo crónico de una o varias sustancias, con alteraciones psicóticas de base, inducidas o asociadas. Si requiere desintoxicación, regresa al programa para su intervención.'},
-{id:'hd',t:'Hospital Día',m:'8',p:'Internación parcial · 4 horas diarias',sm:'Patología dual: consumo crónico con trastornos mentales o alteraciones psicóticas de base, inducidas o asociadas.',ad:'Dependencia física o psicológica crónica a una o varias sustancias, riesgo para sí mismo o de sobredosis, o dificultad para manejar su medicación.'}];
+{id:'hd',t:'Hospital Día',m:'8',p:'Internación parcial',sm:'Patología dual: consumo crónico con trastornos mentales o alteraciones psicóticas de base, inducidas o asociadas.',ad:'Dependencia física o psicológica crónica a una o varias sustancias, riesgo para sí mismo o de sobredosis, o dificultad para manejar su medicación.'}];
 let cur='bajo';
 const drawNiv=()=>{
 $('tabs').innerHTML=NIV.map(n=>`<button type="button" role="tab" class="tab" id="t-${n.id}" aria-selected="${n.id===cur}" aria-controls="panel"><span>${n.t}</span><small>${n.m} meses</small></button>`).join('');
@@ -846,7 +844,7 @@ drawNiv();
 $('tabs').addEventListener('keydown',e=>{if(!/Arrow(Up|Down|Left|Right)/.test(e.key))return;e.preventDefault();const i=NIV.findIndex(x=>x.id===cur),d=/Down|Right/.test(e.key)?1:-1;cur=NIV[(i+d+NIV.length)%NIV.length].id;drawNiv();$('t-'+cur).focus()});
 
 // equipo y temas
-$('equipo').innerHTML=['Psiquiatría','Medicina general','Psicología especializada en consumo','Terapia de familia','Trabajo social','Enfermería','Terapia ocupacional','Química farmacéutica','Yoga','Entrenamiento físico'].map(t=>`<span>${t}</span>`).join('');
+$('equipo').innerHTML=['Psiquiatría','Medicina general','Psicología','Terapia de familia','Trabajo social','Enfermería'].map(t=>`<span>${t}</span>`).join('');
 $('temas').innerHTML=['Procesos de duelo','Ansiedad y estrés','Regulación emocional','Crisis vitales','Autoestima y relaciones','Agotamiento emocional','Adaptación a cambios','Escuelas de padres'].map(t=>`<span>${t}</span>`).join('');
 
 // sedes
