@@ -46,9 +46,9 @@ section{padding:96px 0}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 /* barra superior */
-.top{background:var(--dark);color:#E9E6EA;font-size:13px}
+.top{background:#B0105F;color:#fff;font-size:13px}
 .top .w{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
-.top a{color:#E9E6EA;text-decoration:none;margin-left:18px}.top a:first-child{margin-left:0}
+.top a{color:#fff;text-decoration:none;margin-left:18px}.top a:first-child{margin-left:0}
 /* encabezado */
 .fixhead{position:sticky;top:0;z-index:50;box-shadow:0 1px 0 var(--line)}
 .fixhead.sc{box-shadow:0 10px 30px rgba(42,42,48,.12)}
@@ -124,13 +124,13 @@ nav.m a:hover,nav.m a.on{background:var(--rosa);color:var(--fu)}
 .cinta span{display:inline-flex;align-items:center;gap:26px;padding-right:26px}
 
 /* marco */
-.marco{background:#2A2A30;color:#fff;position:relative;overflow:hidden;padding:120px 0 110px;margin-top:-18px}
-.marco .q{position:absolute;right:40px;top:20px;font:800 400px/1 Urbanist,sans-serif;color:#EB268F;opacity:.14}
-.marco .kick{color:#F37DBB}
+.marco{background:var(--rosa);color:var(--ink);position:relative;overflow:hidden;padding:120px 0 110px;margin-top:-18px}
+.marco .q{position:absolute;right:40px;top:20px;font:800 400px/1 Urbanist,sans-serif;color:#EB268F;opacity:.16}
+.marco .kick{color:var(--fu)}
 .marco blockquote{font:600 clamp(28px,3.6vw,44px)/1.2 Urbanist,sans-serif;margin:20px 0 48px;max-width:1040px}
-.marco blockquote span{color:var(--ci)}
-.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;border-top:1px solid #45454E;padding-top:40px}
-.tri h3{font-size:22px}.tri p{font-size:15px;color:#CFCFD6;margin:10px 0 0}
+.marco blockquote span{color:var(--ciD)}
+.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;border-top:1px solid color-mix(in srgb,var(--fu2) 30%,transparent);padding-top:40px}
+.tri h3{font-size:22px}.tri p{font-size:15px;color:var(--soft);margin:10px 0 0}
 
 /* servicios */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:44px}
@@ -229,12 +229,12 @@ nav.m a:hover,nav.m a.on{background:var(--rosa);color:var(--fu)}
 .tres div{background:var(--card);border-radius:22px;padding:20px;border:2px solid var(--ciD)}
 .tres b{display:block;font:800 20px Urbanist,sans-serif;color:var(--ciD)}
 .tres span{font-size:14.5px;color:var(--soft)}
-.sana aside{display:flex;flex-direction:column;justify-content:center;background:#2A2A30;color:#fff;border-radius:32px;padding:34px;box-shadow:10px 10px 0 var(--fu2)}
+.sana aside{display:flex;flex-direction:column;justify-content:center;background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:32px;padding:34px;box-shadow:10px 10px 0 var(--fu2)}
 .sana aside h3{font-size:26px;font-weight:800}
-.sana aside .big{font:800 56px/1 Urbanist,sans-serif;color:var(--ci);margin-top:18px}
-.sana aside p{color:#D8D6DC;font-size:15px;margin:6px 0 0}
+.sana aside .big{font:800 56px/1 Urbanist,sans-serif;color:var(--ciD);margin-top:18px}
+.sana aside p{color:var(--soft);font-size:15px;margin:6px 0 0}
 .sana aside .emp{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
-.sana aside .emp span{border:1px solid #55555E;border-radius:999px;padding:6px 12px;font-size:13.5px}
+.sana aside .emp span{border:1px solid var(--line);background:var(--celeste);border-radius:999px;padding:6px 12px;font-size:13.5px}
 
 /* faq */
 .fq{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;margin-top:44px}
@@ -271,15 +271,15 @@ summary small{display:block;font:700 12px 'Open Sans',sans-serif;color:var(--fu)
 .hor span{font-size:15px;color:var(--soft)}
 
 /* contacto */
-.cto{background:#2A2A30;color:#fff;position:relative;overflow:hidden}
+.cto{background:var(--celeste);color:var(--ink);position:relative;overflow:hidden}
 .cto .w{display:flex;flex-wrap:wrap;gap:48px;position:relative}
 .cto .tx{flex:1 1 380px}
-.cto h2{color:#fff}
-.cto .lead{color:#D8D6DC}
+.cto h2{color:var(--ink)}
+.cto .lead{color:var(--soft)}
 .canales{display:grid;gap:12px;margin-top:28px}
-.canales a,.canales div{display:flex;gap:14px;align-items:center;color:#fff;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid #45454E;border-radius:20px;padding:14px 18px}
+.canales a,.canales div{display:flex;gap:14px;align-items:center;color:var(--ink);text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 20px rgba(42,42,48,.06);padding:14px 18px}
 .canales b{display:block;font-family:Urbanist,sans-serif;font-size:17px}
-.canales small{color:#C9C7CE;font-size:14px}
+.canales small{color:var(--soft);font-size:14px}
 .canales .i{width:42px;height:42px;border-radius:12px;background:#1FB56B;display:flex;align-items:center;justify-content:center;flex:none}
 .canales .i.m{background:var(--fu2)}
 form{flex:1.1 1 420px;background:var(--bg);color:var(--ink);border-radius:32px;padding:34px;display:grid;gap:16px;box-shadow:10px 10px 0 var(--ci)}
@@ -294,13 +294,15 @@ textarea{min-height:96px;resize:vertical}
 .msg.err{color:#C1121F;font-weight:700}
 
 /* pie */
-footer{background:#1E1D22;color:#BDBAC2;padding:64px 0 32px;font-size:14px}
+footer{background:var(--card);color:var(--soft);border-top:1px solid var(--line);padding:64px 0 32px;font-size:14px}
 footer .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px}
 footer img{height:56px;width:auto;margin-bottom:14px}
-footer h4{color:#fff;font:700 16px Urbanist,sans-serif;margin:0 0 12px}
-footer a,footer button.lk{color:#E3E3E8;text-decoration:none;display:block;margin:0 0 8px;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:left}
-footer a:hover,footer button.lk:hover{color:#fff;text-decoration:underline}
-footer .legal{border-top:1px solid #38363D;margin-top:40px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer .flb{display:none}:root[data-theme=dark] footer .flc{display:none}:root[data-theme=dark] footer .flb{display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) footer .flc{display:none}:root:not([data-theme=light]) footer .flb{display:block}}
+footer h4{color:var(--ink);font:700 16px Urbanist,sans-serif;margin:0 0 12px}
+footer a,footer button.lk{color:var(--ink);text-decoration:none;display:block;margin:0 0 8px;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:left}
+footer a:hover,footer button.lk:hover{color:var(--fu);text-decoration:underline}
+footer .legal{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1FB56B;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(0,0,0,.25)}
 
 
@@ -327,7 +329,7 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 <div class="fixhead">
 <div class="top"><div class="w">
 <span>Lun · Mié · Jue 8:00 a 12:00 y 2:00 a 6:00 &nbsp;·&nbsp; Mar · Vie 7:00 a 12:00 y 2:00 a 6:00</span>
-<span><a href="#pqrsf">PQRSF</a><button class="lk" data-open="dlg-derechos" style="background:none;border:0;color:#E9E6EA;font:inherit;cursor:pointer;margin-left:18px;padding:0">Derechos y deberes</button><a href="https://www.instagram.com/mediccolips/">Instagram</a></span>
+<span><a href="#pqrsf">PQRSF</a><button class="lk" data-open="dlg-derechos" style="background:none;border:0;color:#fff;font:inherit;cursor:pointer;margin-left:18px;padding:0">Derechos y deberes</button><a href="https://www.instagram.com/mediccolips/">Instagram</a></span>
 </div></div>
 
 <header>
@@ -498,9 +500,9 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 <p>Capacitaciones, escuelas de padres y procesos de salud mental organizacional para colaboradores y sus familias.</p>
 <div class="big">+10 años</div>
 <p>de trayectoria en duelo y bienestar emocional.</p>
-<p style="margin-top:18px;font-weight:700;color:#fff">Han confiado en nosotros</p>
+<p style="margin-top:18px;font-weight:700;color:var(--ink)">Han confiado en nosotros</p>
 <div class="emp"><span>Casa Luker</span><span>Coocalpro</span><span>Zagales</span><span>Nicole SAS</span><span>Alcaldía de Manizales</span></div>
-<a class="btn" style="background:#fff;color:#2A2A30" href="https://wa.me/573122812428?text=Hola%2C%20quiero%20una%20propuesta%20de%20SANA%20para%20mi%20empresa">Pedir propuesta para mi empresa</a>
+<a class="btn d" href="https://wa.me/573122812428?text=Hola%2C%20quiero%20una%20propuesta%20de%20SANA%20para%20mi%20empresa">Pedir propuesta para mi empresa</a>
 </aside>
 <div class="tres">
 <div><b>Intervención</b><span>Espacios terapéuticos individuales y grupales.</span></div>
@@ -586,7 +588,7 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 <footer>
 <div class="w">
 <div class="g">
-<div><img src="img/logo-blanco.png" alt="Mediccol IPS"><p style="margin:0">Salud mental y adicciones, con un modelo humanizado y transdisciplinario. Manizales y Armenia.</p></div>
+<div><img class="flc" src="img/logo.png" alt="Mediccol IPS"><img class="flb" src="img/logo-blanco.png" alt="Mediccol IPS"><p style="margin:0">Salud mental y adicciones, con un modelo humanizado y transdisciplinario. Manizales y Armenia.</p></div>
 <div><h4>Navega</h4><a href="#servicios">Servicios</a><a href="#modelo">Modelo SMATH</a><a href="#sana">Programa SANA</a><a href="#preguntas">Preguntas frecuentes</a><a href="#sedes">Sedes</a></div>
 <div><h4>Contacto</h4><a href="https://wa.me/573128552589">Manizales: +57 312 855 2589</a><a href="https://wa.me/573052896394">Armenia: +57 305 289 6394</a><a href="https://wa.me/573122812428">SANA: +57 312 281 2428</a><a href="mailto:contacto@mediccolips.com">contacto@mediccolips.com</a><a href="https://www.instagram.com/mediccolips/">Instagram @mediccolips</a></div>
 <div><h4>Información legal</h4><button class="lk" data-open="dlg-derechos">Derechos y deberes de los usuarios</button><button class="lk" data-open="dlg-datos">Política de tratamiento de datos</button><a href="#pqrsf">PQRSF</a><p style="margin:8px 0 0;font-size:13px">Habilitación: Guayacanes 170010214801 · Palmas 170010214804 · Armenia 630010213801</p></div>
