@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<title>Mediccol IPS · Salud mental y adicciones</title>
+<meta name="claude:search" content="Página web de Mediccol IPS, institución de salud mental y adicciones con sedes en Manizales y Armenia. Presenta el Programa Ambulatorio, Hospital Día, el Programa SANA y el modelo de atención SMATH, con preguntas frecuentes, sedes y un formulario que abre WhatsApp para agendar una valoración. Diseño cálido en fucsia y cian con fotos del equipo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Urbanist:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:light-dark(#FFF8F4,#17151A);--card:light-dark(#fff,#221F26);--ink:light-dark(#2A2A30,#F3EEF1);--soft:light-dark(#55555E,#C9C3CC);--line:light-dark(#F0DCE5,#3A3440);
+--fu:light-dark(#B0105F,#F06AAE);--fu2:#EB268F;--ci:#32BCE1;--ciD:light-dark(#0A6E90,#7FD6F0);--rosa:light-dark(#FDE3EF,#3A1E2D);--celeste:light-dark(#DDF3FB,#16313B);--dark:#2A2A30}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:136px}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Open Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.h{font-family:Urbanist,'Open Sans',sans-serif;letter-spacing:-.02em;margin:0}
+a{color:var(--fu)}
+img{display:block;max-width:100%}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.kick{font-size:14px;font-weight:700;color:var(--fu);margin:0 0 12px}
+.lead{font-size:17px;color:var(--soft);max-width:620px}
+h2{font-size:clamp(34px,4.4vw,50px);line-height:1.06;font-weight:800}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.p{background:var(--fu);color:#fff;box-shadow:0 12px 26px rgba(176,16,95,.25)}
+.btn.d{background:var(--dark);color:#fff}
+.btn.l{background:var(--card);color:var(--ink);border:2px solid var(--ink)}
+:focus-visible{outline:3px solid var(--ci);outline-offset:3px}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes morph{0%,100%{border-radius:58% 42% 55% 45%/48% 60% 40% 52%}50%{border-radius:40% 60% 38% 62%/62% 38% 62% 38%}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.fl{animation:fl 6s ease-in-out infinite}
+.blob{border-radius:58% 42% 55% 45%/48% 60% 40% 52%;animation:morph 14s ease-in-out infinite}
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* barra superior */
+.top{background:#B0105F;color:#fff;font-size:13px}
+.top .w{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.top a{color:#fff;text-decoration:none;margin-left:18px}.top a:first-child{margin-left:0}
+/* encabezado */
+.fixhead{position:sticky;top:0;z-index:50;box-shadow:0 1px 0 var(--line)}
+.fixhead.sc{box-shadow:0 10px 30px rgba(42,42,48,.12)}
+header{position:relative;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.logo img{height:50px;width:auto}
+.logo .b{display:none}
+:root[data-theme=dark] .logo .c{display:none}:root[data-theme=dark] .logo .b{display:block}
+nav.m{display:flex;gap:2px;font-weight:600;font-size:15px}
+nav.m a{color:var(--ink);text-decoration:none;padding:10px 13px;border-radius:999px}
+nav.m a:hover,nav.m a.on{background:var(--rosa);color:var(--fu)}
+.burger{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+#mmenu{display:none;flex-direction:column;padding:6px 24px 18px;border-top:1px solid var(--line)}
+#mmenu a{padding:14px 2px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:17px}
+#mmenu.open{display:flex}
+@media (max-width:700px){.top{font-size:12px}.top .w>span:last-child{display:none}.top .w{justify-content:center;text-align:center;padding-top:6px;padding-bottom:6px}html{scroll-padding-top:150px}}
+@media (max-width:980px){nav.m{display:none}.burger{display:inline-flex;align-items:center;justify-content:center}.hcta{display:none}}
+
+/* hero con video */
+.hero{position:relative;overflow:hidden;min-height:min(calc(100svh - 120px),780px);display:flex;align-items:center;padding:56px 0 120px;isolation:isolate}
+.hero .vbox{position:absolute;top:0;right:0;bottom:0;width:64%;z-index:-1;-webkit-mask:linear-gradient(90deg,transparent 0,#000 34%);mask:linear-gradient(90deg,transparent 0,#000 34%)}
+.hero video,.hero .vbox img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.hero .vbox::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,color-mix(in srgb,var(--bg) 70%,transparent) 0,transparent 30%)}
+.hero .glow{position:absolute;z-index:-2;left:-160px;top:-120px;width:520px;height:520px;background:var(--rosa);opacity:.9}
+.hero .glow2{position:absolute;z-index:-2;left:30%;bottom:-200px;width:420px;height:420px;background:var(--celeste);opacity:.8;animation-delay:-7s}
+.hero .w{position:relative;width:100%}
+.hero .tx{max-width:600px}
+.hero h1{font-size:clamp(48px,6.4vw,84px);line-height:.96;font-weight:800;letter-spacing:-.035em;margin-bottom:24px}
+.hero h1 span{color:var(--fu)}
+.hero p.lead{font-size:19px;margin:0 0 30px;max-width:520px}
+.acts{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.crisis{display:flex;gap:14px;align-items:center;margin-top:30px;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:20px;padding:14px 18px;max-width:520px}
+.crisis b{display:block;font-family:Urbanist,sans-serif;font-size:17px}
+.crisis small{color:var(--soft);font-size:14px}
+.dot{width:12px;height:12px;border-radius:50%;background:#1FB56B;flex:none;box-shadow:0 0 0 6px rgba(31,181,107,.18)}
+.hfl{position:absolute;z-index:2}
+.stk{border-radius:999px;padding:10px 18px;font:800 14px Urbanist,sans-serif;box-shadow:0 12px 26px rgba(42,42,48,.2);white-space:nowrap}
+.stk.a{right:34%;top:16%;background:#fff;color:#2A2A30;border:2px solid #2A2A30;transform:rotate(-7deg)}
+.stk.b{right:4%;top:36%;background:#2A2A30;color:#fff;transform:rotate(6deg)}
+.hstat{left:52%;bottom:150px;width:230px;border-radius:28px;background:linear-gradient(150deg,#5ED0EE,#1FA6CF);padding:22px 24px;color:#0E2B36;box-shadow:0 30px 60px rgba(31,166,207,.35)}
+.hstat .n{font-family:Urbanist,sans-serif;font-size:52px;font-weight:800;line-height:1}
+.hstat p{margin:6px 0 0;font-size:14px;font-weight:600;line-height:1.4}
+.seal{right:5%;top:9%;width:128px;height:128px;border-radius:50%;background:#2A2A30;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 40px rgba(42,42,48,.25)}
+.seal svg.t{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
+.vplay{position:absolute;z-index:3;right:30px;bottom:190px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(42,42,48,.72);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.vplay:focus-visible{outline:3px solid var(--ci);outline-offset:3px}
+.vplay .pl{display:none}.vplay.off .pa{display:none}.vplay.off .pl{display:block}
+@media (max-width:1100px){.stk.a{right:40%}.seal{display:none}.hstat{left:auto;right:4%}.vplay{top:24px;bottom:auto}}
+@media (max-width:900px){
+.hero{display:block;min-height:0;padding:0 0 110px}
+.hero .vbox{position:relative;width:100%;height:min(108vw,520px);-webkit-mask:linear-gradient(0deg,transparent 0,#000 30%);mask:linear-gradient(0deg,transparent 0,#000 30%)}
+.hero .vbox::after{display:none}
+.hero video,.hero .vbox img{object-position:50% 18%}
+.hero .w{margin-top:-70px}
+.stk.a{right:auto;left:16px;top:24px}.stk.b{right:16px;top:auto;bottom:auto;top:min(78vw,380px)}
+.hstat{display:none}.vplay{top:16px;right:16px;bottom:auto}
+.hero .glow{top:auto;bottom:-120px}
+}
+
+/* convenios */
+.conv{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0}
+.conv .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px}
+.conv p{margin:0;font-weight:700;font-family:Urbanist,sans-serif;font-size:20px}
+.logos{display:flex;flex-wrap:wrap;align-items:center;gap:22px 44px}
+.logos img{height:40px;width:auto;object-fit:contain}
+.logos span{border:2px solid var(--ink);border-radius:999px;padding:8px 18px;font-weight:700;font-size:15px}
+.conv .logos .lg{background:#fff;border-radius:14px;padding:10px 16px}
+
+/* cinta */
+.cinta{background:var(--fu);color:#fff;overflow:hidden;padding:24px 0;transform:rotate(-1.2deg);margin:32px -20px 0}
+.cinta div{display:flex;width:max-content;animation:mq 30s linear infinite;font:800 38px Urbanist,sans-serif;white-space:nowrap}
+.cinta span{display:inline-flex;align-items:center;gap:26px;padding-right:26px}
+
+/* marco */
+.marco{background:var(--celeste);color:var(--ink);position:relative;overflow:hidden;padding:120px 0 110px;margin-top:-18px}
+.marco .q{position:absolute;right:40px;top:20px;font:800 400px/1 Urbanist,sans-serif;color:#EB268F;opacity:.16}
+.marco .kick{color:var(--fu)}
+.marco blockquote{font:600 clamp(28px,3.6vw,44px)/1.2 Urbanist,sans-serif;margin:20px 0 48px;max-width:1040px}
+.marco blockquote span{color:var(--ciD)}
+.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;border-top:1px solid color-mix(in srgb,var(--ci) 45%,transparent);padding-top:40px}
+.tri h3{font-size:22px}.tri p{font-size:15px;color:var(--soft);margin:10px 0 0}
+
+/* servicios */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:44px}
+.card{border-radius:32px;padding:34px;border:2px solid;display:flex;flex-direction:column;gap:14px;transition:transform .3s}
+.card:hover{transform:translateY(-6px) rotate(-.5deg)}
+.card .ic{width:58px;height:58px;border-radius:18px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(42,42,48,.1)}
+.card h3{font-size:28px;font-weight:800}
+.card p{margin:0;font-size:16px}
+.card ul{margin:0;padding-left:18px;font-size:15px}
+.card .pill{align-self:flex-start;font-size:13px;font-weight:700;border-radius:999px;padding:5px 12px;background:#fff;color:#2A2A30}
+.card a.more{margin-top:auto;font-weight:700}
+.c1{background:var(--rosa);border-color:var(--fu);box-shadow:10px 10px 0 var(--fu)}
+.c2{background:var(--celeste);border-color:var(--ciD);box-shadow:10px 10px 0 var(--ciD)}
+.c3{background:var(--card);border-color:var(--ink);box-shadow:10px 10px 0 var(--ink)}
+
+/* modelo */
+.modelo{background:var(--card)}
+.mtop{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px 64px;align-items:end}
+.mtop .lead{max-width:none;margin:0}
+.esf{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.esf span{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:8px 14px;font:700 14px Urbanist,sans-serif;background:var(--rosa);color:var(--fu)}
+.esf span:nth-child(even){background:var(--celeste);color:var(--ciD)}
+.esf span::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+@media (max-width:900px){.mtop{grid-template-columns:1fr}}
+.ruta{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin:52px 0 0;position:relative;counter-reset:r}
+.ruta::before{content:"";position:absolute;left:5%;right:5%;top:32px;border-top:3px dashed #F3C3DA}
+.paso{position:relative;text-align:left}
+.paso .n{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 22px Urbanist,sans-serif;color:#fff;background:#0A7AA0;box-shadow:0 0 0 7px var(--card),0 14px 30px rgba(42,42,48,.2);margin-bottom:18px}
+.paso:last-child .n{background:var(--fu)}
+.paso h3{font-size:20px;font-weight:700}
+.paso p{font-size:14.5px;color:var(--soft);margin:6px 0 0}
+@media (max-width:860px){.ruta{grid-template-columns:minmax(0,1fr);gap:4px}.ruta::before{left:31px;right:auto;top:30px;bottom:30px;border-top:0;border-left:3px dashed #F3C3DA}.paso{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 20px;padding:12px 0}.paso .n{grid-row:span 2;margin:0}}
+.niv{display:flex;flex-wrap:wrap;gap:28px;margin-top:72px;align-items:stretch}
+.niv .side{flex:1 1 300px;display:flex;flex-direction:column;gap:10px}
+.niv .side h3{font-size:30px;font-weight:800;margin-bottom:8px}
+.tab{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:64px;padding:12px 18px;border-radius:20px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:700;font-size:16px;text-align:left;cursor:pointer;transition:all .25s}
+.tab small{font-weight:700;font-size:13px;border-radius:999px;padding:4px 10px;background:var(--rosa);color:var(--fu)}
+.tab[aria-selected=true]{background:var(--fu);border-color:#2A2A30;color:#fff;box-shadow:6px 6px 0 #2A2A30;transform:translate(-2px,-2px)}
+.tab[aria-selected=true] small{background:rgba(255,255,255,.22);color:#fff}
+.panel{flex:2 1 460px;border-radius:32px;border:2px solid #2A2A30;background:var(--bg);padding:36px;box-shadow:10px 10px 0 var(--ci);display:flex;flex-direction:column;gap:18px}
+.panel .dur{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.panel .dur b{font:800 64px/1 Urbanist,sans-serif;color:var(--fu)}
+.panel .dur span{font-size:17px;font-weight:600}
+.panel .crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.panel .crit div{background:var(--card);border-radius:20px;padding:20px;border:1px solid var(--line)}
+.panel h4{margin:0 0 6px;font:700 18px Urbanist,sans-serif}
+.panel p{margin:0;font-size:15px;color:var(--soft)}
+.panel .nota{font-size:14px;color:var(--soft)}
+.anio{margin-top:40px;display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;background:linear-gradient(120deg,#0A7AA0,#32BCE1);color:#fff;border-radius:36px;padding:40px 44px}
+.anio .n{font:800 96px/1 Urbanist,sans-serif}
+.anio .n small{font-size:28px;margin-left:6px}
+.anio .t{flex:1 1 380px}
+.anio h3{font-size:30px;font-weight:800}
+.anio p{margin:8px 0 0;font-size:16px;color:#EAF8FD}
+.anio ul{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0;padding:0;list-style:none}
+.anio li{background:rgba(255,255,255,.18);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+
+/* familia */
+.fam{padding:64px 0 72px}
+.fam .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:48px;align-items:stretch}
+.fam .vfam{position:relative;border-radius:32px;overflow:hidden;min-height:520px;box-shadow:14px 14px 0 var(--fu2),0 30px 60px rgba(42,42,48,.18)}
+.fam .vfam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 30%}
+.fam .vfam::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(42,42,48,.72) 0,rgba(42,42,48,0) 42%);pointer-events:none}
+.fam .vchip{position:absolute;z-index:2;top:20px;left:20px;background:#fff;color:#2A2A30;border-radius:999px;padding:8px 14px 8px 10px;font:800 13px Urbanist,sans-serif;display:flex;gap:8px;align-items:center;box-shadow:0 10px 24px rgba(42,42,48,.18)}
+.fam .vchip i{width:10px;height:10px;border-radius:50%;background:#1FB56B;box-shadow:0 0 0 5px rgba(31,181,107,.2)}
+.fam .vtrust{position:absolute;z-index:2;left:20px;right:20px;bottom:20px;display:flex;gap:14px;align-items:center;color:#fff}
+.fam .vtrust .s{width:46px;height:46px;flex:none;border-radius:14px;background:var(--ci);display:flex;align-items:center;justify-content:center;color:#0E2B36}
+.fam .vtrust b{display:block;font:800 17px Urbanist,sans-serif}
+.fam .vtrust small{font-size:13px;opacity:.9;line-height:1.4;display:block}
+.fam .tx h2{font-size:clamp(34px,4.4vw,50px)}
+.fam .ben{gap:10px;margin-top:22px}
+.fam .ben div{padding:14px 18px}
+.fam .equipo{margin-top:14px}
+@media (max-width:900px){.fam .w{grid-template-columns:1fr;gap:40px}.fam .vfam{min-height:0;aspect-ratio:4/5;max-height:560px;box-shadow:10px 10px 0 var(--fu2)}}
+@media (max-width:600px){.fam .vchip{display:none}.fam .vtrust small{font-size:12px}.fam{padding:48px 0 56px}}
+.ben{display:grid;gap:14px;margin-top:28px}
+.ben div{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px}
+.ben .i{width:44px;height:44px;border-radius:14px;background:var(--rosa);color:var(--fu);display:flex;align-items:center;justify-content:center;flex:none}
+.ben b{display:block;font:700 18px Urbanist,sans-serif}
+.ben span{font-size:15px;color:var(--soft)}
+.equipo{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.equipo span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+
+/* sana */
+.sana{background:var(--celeste);position:relative;overflow:hidden}
+.sana .w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 48px;align-items:stretch}
+.sana .tx{min-width:0}
+.sana .tres,.sana .sacts{grid-column:1/-1}
+.sana .tres{margin:8px 0 0}
+@media (max-width:900px){.sana .w{grid-template-columns:1fr}}
+.sana .sl{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.sana .sl img{width:120px;height:auto;background:#fff;border-radius:18px;padding:8px 12px}
+.temas{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.temas span{background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;border:1px solid transparent}
+.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin:26px 0}
+.tres div{background:var(--card);border-radius:22px;padding:20px;border:2px solid var(--ciD)}
+.tres b{display:block;font:800 20px Urbanist,sans-serif;color:var(--ciD)}
+.tres span{font-size:14.5px;color:var(--soft)}
+.sana aside{display:flex;flex-direction:column;justify-content:center;background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:32px;padding:34px;box-shadow:10px 10px 0 var(--fu2)}
+.sana aside h3{font-size:26px;font-weight:800}
+.sana aside .big{font:800 56px/1 Urbanist,sans-serif;color:var(--ciD);margin-top:18px}
+.sana aside p{color:var(--soft);font-size:15px;margin:6px 0 0}
+.sana aside .emp{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+.sana aside .emp span{border:1px solid var(--line);background:var(--celeste);border-radius:999px;padding:6px 12px;font-size:13.5px}
+
+/* faq */
+.fq{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;margin-top:44px}
+.fq .l{flex:1 1 280px;display:flex;flex-direction:column;gap:10px}
+.fq input{width:100%;height:54px;padding:0 18px 0 48px;font:inherit;font-size:16px;border:2px solid var(--ink);border-radius:999px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23B0105F' stroke-width='2.4' stroke-linecap='round' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 18px center;color:var(--ink);box-shadow:5px 5px 0 var(--ink);margin-bottom:10px}
+.fq .r{flex:2.2 1 480px;display:flex;flex-direction:column;gap:12px}
+.fq .r h3{font-size:22px;font-weight:700;margin-bottom:4px}
+details{border:1px solid var(--line);border-radius:22px;background:var(--card);box-shadow:0 14px 34px rgba(176,16,95,.07)}
+summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;justify-content:space-between;gap:16px;align-items:center;font:600 18px/1.35 Urbanist,sans-serif;min-height:64px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;background:var(--rosa);color:var(--fu);display:flex;align-items:center;justify-content:center;font-size:22px}
+details[open] summary::after{content:"−"}
+details p{margin:0;padding:0 22px 22px;color:var(--soft);font-size:15.5px}
+summary small{display:block;font:700 12px 'Open Sans',sans-serif;color:var(--fu);margin-bottom:4px}
+.ayuda{padding:22px;border-radius:24px;background:var(--ci);color:#0E2B36;border:2px solid #2A2A30;box-shadow:6px 6px 0 #2A2A30;margin-top:8px}
+.ayuda b{font-size:16px}.ayuda p{margin:6px 0 14px;font-size:14px}
+
+/* sedes */
+.sedes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin-top:44px}
+.sede{background:var(--card);border:1px solid var(--line);border-radius:32px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 34px rgba(176,16,95,.07)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:1}
+.mapa{position:relative;height:240px;background:var(--celeste);overflow:hidden}
+.mapa svg.bgm{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:50%;top:46%;transform:translate(-50%,-100%)}
+.sede .in{padding:24px 26px 26px;display:flex;flex-direction:column;gap:6px;flex:1}
+.sede .ciu{font-size:13px;font-weight:700;color:var(--fu)}
+.sede h3{font-size:24px;font-weight:800}
+.sede .dir{font-size:16px}
+.sede .hab{font-size:13px;color:var(--soft)}
+.sede .bt{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.sede .bt .btn{min-height:44px;padding:0 18px;font-size:14px}
+.hor{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px 26px}
+.hor b{font-family:Urbanist,sans-serif;font-size:18px}
+.hor span{font-size:15px;color:var(--soft)}
+
+/* contacto */
+.cto{background:var(--celeste);color:var(--ink);position:relative;overflow:hidden}
+.cto .w{display:flex;flex-wrap:wrap;gap:48px;position:relative}
+.cto .tx{flex:1 1 380px}
+.cto h2{color:var(--ink)}
+.cto .lead{color:var(--soft)}
+.canales{display:grid;gap:12px;margin-top:28px}
+.canales button.pq{font:inherit;text-align:left;cursor:pointer;width:100%;border:2px solid var(--fu2)!important}
+.canales button.pq em{display:block;font-style:normal;font-weight:700;color:var(--fu);font-size:14px;margin-top:4px}
+.canales a,.canales div,.canales button{display:flex;gap:14px;align-items:center;color:var(--ink);text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 20px rgba(42,42,48,.06);padding:14px 18px}
+.canales b{display:block;font-family:Urbanist,sans-serif;font-size:17px}
+.canales small{color:var(--soft);font-size:14px}
+.canales .i{width:42px;height:42px;border-radius:12px;background:#1FB56B;display:flex;align-items:center;justify-content:center;flex:none}
+.canales .i.m{background:var(--fu2)}
+form{flex:1.1 1 420px;background:var(--bg);color:var(--ink);border-radius:32px;padding:34px;display:grid;gap:16px;box-shadow:10px 10px 0 var(--ci)}
+form h3{font-size:26px;font-weight:800}
+label{display:grid;gap:6px;font-weight:700;font-size:14px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--soft)}
+.chk input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px;accent-color:#B0105F}
+.msg{font-size:14px;color:var(--soft);margin:0}
+.msg.err{color:#C1121F;font-weight:700}
+
+/* pie */
+footer{background:var(--card);color:var(--soft);border-top:1px solid var(--line);padding:64px 0 32px;font-size:14px}
+footer .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px}
+footer img{height:56px;width:auto;margin-bottom:14px}
+footer .flb{display:none}:root[data-theme=dark] footer .flc{display:none}:root[data-theme=dark] footer .flb{display:block}
+footer h4{color:var(--ink);font:700 16px Urbanist,sans-serif;margin:0 0 12px}
+footer a,footer button.lk{color:var(--ink);text-decoration:none;display:block;margin:0 0 8px;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:left}
+footer a:hover,footer button.lk:hover{color:var(--fu);text-decoration:underline}
+footer .legal{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1FB56B;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(0,0,0,.25)}
+
+
+/* curvas entre secciones */
+.cv{position:relative}
+.cv::before,.cvb::after{content:"";position:absolute;left:0;right:0;height:clamp(44px,7vw,96px);background:var(--bg);z-index:2;pointer-events:none;-webkit-mask:var(--cvm) center/100% 100% no-repeat;mask:var(--cvm) center/100% 100% no-repeat}
+.cv::before{top:-1px;--cvm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1440V54C1180 22 900 4 640 6 400 8 180 40 0 96Z'/%3E%3C/svg%3E")}
+.cvb::after{bottom:-1px;--cvm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100H1440V4C1180 50 900 92 640 94 400 92 180 66 0 46Z'/%3E%3C/svg%3E")}
+section.cv{padding-top:calc(60px + clamp(44px,7vw,96px))}
+section.cvb{padding-bottom:calc(80px + clamp(44px,7vw,96px))}
+/* diálogos legales */
+dialog{border:0;border-radius:28px;padding:0;max-width:760px;width:calc(100% - 32px);max-height:86vh;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(20,18,24,.6)}
+/* formulario PQRSF */
+.fpq{display:grid;gap:14px;padding:12px 0 0;box-shadow:none;background:transparent;border-radius:0}
+.fpq[hidden],.pqok[hidden]{display:none}
+.pqi{margin:0;color:var(--soft)}
+.pqt{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.pqt legend{font-weight:700;font-size:14px;margin-bottom:8px;padding:0}
+.pqt label{display:block}
+.pqt input{position:absolute;opacity:0;width:1px;height:1px}
+.pqt span{display:inline-block;padding:9px 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:700;font-size:14px;cursor:pointer}
+.pqt input:checked+span{background:var(--fu);border-color:var(--fu);color:#fff}
+.pqt input:focus-visible+span{outline:3px solid var(--ci);outline-offset:2px}
+.hpot{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pqok{text-align:center;padding:30px 10px}
+.pqok .ic{width:64px;height:64px;border-radius:50%;background:#1FB56B;color:#fff;font-size:34px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.pqok h4{font:800 26px Urbanist,sans-serif;margin:0 0 8px}
+.pqok .rad{font:800 26px ui-monospace,Menlo,Consolas,monospace;color:var(--fu);margin:4px 0 14px}
+
+dialog .hd{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 28px;border-bottom:1px solid var(--line)}
+dialog .hd h3{font-size:24px;font-weight:800}
+dialog .bd{padding:8px 28px 28px;font-size:15px}
+dialog .bd h4{font:700 17px Urbanist,sans-serif;margin:22px 0 6px}
+dialog .bd p{margin:0 0 10px;color:var(--soft)}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer;flex:none}
+</style>
+</head>
+<body id="top">
+
+<div class="fixhead">
+<div class="top"><div class="w">
+<span>Lun · Mié · Jue 8:00 a 12:00 y 2:00 a 6:00 &nbsp;·&nbsp; Mar · Vie 7:00 a 12:00 y 2:00 a 6:00</span>
+<span><a href="#pqrsf" data-pqrsf="">PQRSF</a><button class="lk" data-open="dlg-derechos" style="background:none;border:0;color:#fff;font:inherit;cursor:pointer;margin-left:18px;padding:0">Derechos y deberes</button><a href="https://www.instagram.com/mediccolips/">Instagram</a></span>
+</div></div>
+
+<header>
+<div class="w">
+<a class="logo" href="#top" aria-label="Mediccol IPS, volver al inicio"><img class="c" src="img/logo.png" alt="Mediccol IPS"><img class="b" src="img/logo-blanco.png" alt="Mediccol IPS"></a>
+<nav class="m" aria-label="Menú principal">
+<a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#modelo">Modelo SMATH</a><a href="#sana">Programa SANA</a><a href="#preguntas">Preguntas</a><a href="#sedes">Sedes</a>
+</nav>
+<div style="display:flex;gap:10px;align-items:center">
+<a href="#contacto" class="btn d hcta">Agendar valoración</a>
+<button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mmenu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+<nav id="mmenu" aria-label="Menú móvil">
+<a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#modelo">Modelo SMATH</a><a href="#sana">Programa SANA</a><a href="#preguntas">Preguntas</a><a href="#sedes">Sedes</a><a href="#contacto">Agendar valoración</a>
+</nav>
+</header>
+</div>
+
+<main>
+<section class="hero">
+<div class="blob glow" aria-hidden="true"></div><div class="blob glow2" aria-hidden="true"></div>
+<div class="vbox">
+<video id="hvid" autoplay muted loop playsinline preload="auto" poster="vid/hero-poster.jpg" aria-label="Profesional de Mediccol IPS dando la bienvenida"><source src="vid/hero.mp4" type="video/mp4"></video>
+</div>
+<button class="vplay" id="vplay" type="button" aria-label="Pausar video"><svg class="pa" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="pl" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
+<div class="hfl stk a up" style="animation-delay:.5s">Atención humanizada</div>
+<div class="hfl stk b up" style="animation-delay:.65s">Modelo transdisciplinario</div>
+<div class="hfl seal" aria-hidden="true">
+<svg class="t" viewBox="0 0 148 148"><defs><path id="cir" d="M74 74 m-54 0 a54 54 0 1 1 108 0 a54 54 0 1 1 -108 0"/></defs><text fill="#fff" style="font:700 12.5px Urbanist,sans-serif;letter-spacing:3.4px"><textPath href="#cir">SANAR EN FAMILIA · CRECER EN COMUNIDAD ·</textPath></text></svg>
+<svg width="34" height="34" viewBox="0 0 24 24" fill="#EB268F"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+</div>
+<div class="hfl hstat up" style="animation-delay:.8s"><div class="n">+20</div><p>años de experiencia del equipo acompañando procesos de adicción</p></div>
+<div class="w">
+<div class="tx">
+<h1 class="up">Sanar en familia.<br><span>Crecer</span> en comunidad.</h1>
+<p class="lead up" style="animation-delay:.15s">En Mediccol IPS acompañamos a las personas y a sus familias en salud mental y adicciones, con un modelo de atención humanizado y transdisciplinario.</p>
+<div class="acts up" style="animation-delay:.3s">
+<a href="#contacto" class="btn p">Agendar una valoración</a>
+<a href="#modelo" style="font-weight:700;color:var(--ink);padding:14px 8px">Ver cómo trabajamos →</a>
+</div>
+<div class="crisis up" style="animation-delay:.45s"><span class="dot" aria-hidden="true"></span><div><b>Nunca estás solo</b><small>Nuestros usuarios cuentan con acompañamiento en crisis las 24 horas, los 7 días de la semana, con un profesional en salud mental.</small></div></div>
+</div>
+</div>
+</section>
+
+<div class="conv" aria-label="Convenios"><div class="w">
+<p>Atendemos usuarios de</p>
+<div class="logos"><span class="lg"><img src="img/sura.png" alt="SURA"></span><span class="lg"><img src="img/sanitas.png" alt="EPS Sanitas"></span><span class="lg"><img src="img/fomag.png" alt="FOMAG"></span><span>Particular</span></div>
+</div></div>
+
+<div style="overflow:hidden;padding:8px 0"><div class="cinta" aria-hidden="true"><div id="cinta"></div></div></div>
+
+<section class="marco cvb" id="quienes">
+<div class="q" aria-hidden="true">”</div>
+<div class="w">
+<p class="kick">Nuestro marco institucional</p>
+<blockquote>“La vivencia comunitaria genera una nueva cultura de las relaciones humanas.” Por eso tomamos distancia de las intervenciones que estigmatizan y abrimos un camino <span>interdisciplinario</span>, centrado en la persona.</blockquote>
+<div class="tri">
+<div><h3>Misión</h3><p>Prestar servicios de promoción, prevención y tratamiento de intervención clínica, con programas ambulatorio y hospital día, con énfasis multidisciplinar, integral y psicoterapéutico en salud mental, adicciones, autolesión e ideación suicida, con calidad y seguridad del paciente.</p></div>
+<div><h3>Visión 2030</h3><p>Ser la empresa líder del Eje Cafetero en salud mental, adicciones, autolesión e ideación suicida, con convenios públicos y privados, capacitación continua e investigación permanente.</p></div>
+<div><h3>Habilitación</h3><p>En Manizales, habilitados por la Dirección Territorial de Salud de Caldas. En Armenia, por la Gobernación del Quindío.</p></div>
+</div>
+</div>
+</section>
+
+<section id="servicios">
+<div class="w">
+<p class="kick">Nuestros servicios</p>
+<h2>Tres caminos para acompañarte.</h2>
+<p class="lead">Cada proceso se construye a partir de una valoración inicial y se ajusta a lo que tú y tu familia necesitan.</p>
+<div class="cards">
+<article class="card c1">
+<div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B0105F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+<span class="pill">3, 6 u 8 meses según el riesgo</span>
+<h3>Programa Ambulatorio</h3>
+<p>Acompañamiento del equipo interdisciplinario sin hospitalización, con consultas, intervenciones individuales y grupales, y seguimiento según tus necesidades.</p>
+<ul><li>Psiquiatría y psicología</li><li>Trabajo social y terapia familiar</li><li>Entrenamiento en autocuidado e integración social y laboral</li><li>Tres niveles: riesgo bajo, medio y alto</li></ul>
+<a class="more" href="#modelo">Conocer los niveles →</a>
+</article>
+<article class="card c2">
+<div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0A6E90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6M12 8v4M10 10h4"/></svg></div>
+<span class="pill">8 meses de proceso</span>
+<h3>Hospital Día</h3>
+<p>Internación parcial con acompañamiento terapéutico estructurado durante la jornada y mayor intensidad de intervención, para quien más lo necesita.</p>
+<ul><li>Psiquiatría, psicología y medicina general</li><li>Trabajo social, terapia familiar y enfermería</li><li>Entrenamiento en autocuidado e integración social y laboral</li></ul>
+<a class="more" href="#modelo" style="color:var(--ciD)">Ver cómo funciona →</a>
+</article>
+<article class="card c3">
+<div class="ic"><img src="img/sana.png" alt="" style="width:46px;height:auto"></div>
+<span class="pill" style="background:var(--rosa);color:var(--fu)">Particulares y empresas</span>
+<h3>Programa SANA</h3>
+<p>Acompañamiento clínico y emocional para duelo, ansiedad, estrés y crisis vitales, para niños, adolescentes y adultos, presencial o virtual.</p>
+<ul><li>Procesos terapéuticos individuales</li><li>Grupos de duelo cada 15 días</li><li>Bienestar emocional en empresas</li></ul>
+<a class="more" href="#sana" style="color:var(--ink)">Conocer SANA →</a>
+</article>
+</div>
+</div>
+</section>
+
+<section class="modelo cv cvb" id="modelo">
+<div class="w">
+<div class="mtop">
+<div><p class="kick">Nuestro modelo de atención</p>
+<h2>SMATH: Salud Mental y Adicciones hacia la Transformación Humana.</h2></div>
+<div><p class="lead">Es la forma en que prestamos el Programa Ambulatorio y Hospital Día: un modelo propio, construido con evidencia científica y adaptado a nuestra región, que ve a cada persona en lo biológico, mental, social, cultural y espiritual.</p>
+<div class="esf" aria-label="Esferas que atiende el modelo"><span>Biológica</span><span>Mental</span><span>Social</span><span>Cultural</span><span>Espiritual</span></div></div>
+</div>
+
+<div class="ruta">
+<div class="paso"><div class="n">1</div><h3>Valoración</h3><p>Psiquiatría o medicina general y psicología conocen tu caso.</p></div>
+<div class="paso"><div class="n">2</div><h3>Clasificación del riesgo</h3><p>Definimos tu nivel y evaluamos el núcleo familiar.</p></div>
+<div class="paso"><div class="n">3</div><h3>Intervención</h3><p>Ambulatoria u Hospital Día, con objetivos individuales.</p></div>
+<div class="paso"><div class="n">4</div><h3>Egreso</h3><p>Cuando hay resultados en todas las esferas evaluadas.</p></div>
+<div class="paso"><div class="n">5</div><h3>Prevención de recaída</h3><p>Te seguimos acompañando durante 12 meses.</p></div>
+</div>
+
+<div class="niv">
+<div class="side">
+<h3>Un plan según tu nivel.</h3>
+<p class="lead" style="margin:0 0 10px;font-size:16px">Elige un nivel para ver a quién está dirigido. Tu nivel lo define el equipo en la valoración inicial.</p>
+<div role="tablist" aria-label="Niveles de atención" id="tabs"></div>
+</div>
+<div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+</div>
+
+<div class="anio">
+<div class="n">12<small>meses</small></div>
+<div class="t"><h3>Y un año más a tu lado.</h3>
+<p>Quien culmina con éxito su proceso, en cualquier nivel o programa, entra al acompañamiento de prevención de recaída con controles de psicología y psiquiatría durante 12 meses.</p>
+<ul><li>Grupos de apoyo quincenales para egresados, sin costo</li><li>Terapias multifamiliares semanales, sin costo</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="fam">
+<div class="w">
+<div class="vfam">
+<video id="vfam" autoplay muted loop playsinline preload="metadata" poster="vid/equipo2-poster.jpg" aria-label="Profesional de Mediccol IPS en un consultorio"><source src="vid/equipo2.mp4" type="video/mp4"></video>
+<span class="vchip"><i aria-hidden="true"></i>Nuestro equipo te acompaña</span>
+<div class="vtrust"><span class="s"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>Servicios habilitados</b><small>Manizales por la Dirección Territorial de Salud de Caldas y Armenia por la Gobernación del Quindío. Atención confidencial.</small></div></div>
+</div>
+<div class="tx">
+<p class="kick">Con tu familia</p>
+<h2>Nadie sana solo.</h2>
+<p class="lead" style="margin-top:16px">La familia hace parte del proceso. Fortalecemos las redes de apoyo y promovemos entornos favorables para el bienestar, siempre respetando tu autonomía y confidencialidad.</p>
+<div class="ben">
+<div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span><p style="margin:0"><b>Psicoterapia familiar</b><span>Espacios de orientación e intervención con el núcleo familiar.</span></p></div>
+<div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87"/></svg></span><p style="margin:0"><b>Convivencia y comunidad</b><span>Terapias multifamiliares y grupos de apoyo que crean red.</span></p></div>
+<div><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><p style="margin:0"><b>Acompañamiento en crisis 24/7</b><span>Para nuestros usuarios, siempre con un profesional en salud mental.</span></p></div>
+</div>
+<p class="kick" style="margin-top:30px">Nuestro equipo interdisciplinario</p>
+<div class="equipo" id="equipo"></div>
+</div>
+</div>
+</section>
+
+<section class="sana cv cvb" id="sana">
+<div class="w">
+<div class="tx">
+<div class="sl"><img src="img/sana.png" alt="Programa SANA Mediccol IPS"><p class="kick" style="margin:0">Programa SANA · para particulares</p></div>
+<h2>Un espacio para sanar lo que duele.</h2>
+<p class="lead" style="margin-top:16px">SANA es la iniciativa de Mediccol IPS para acompañar el bienestar psicológico de las personas, sus vínculos y sus contextos. Atendemos niños, niñas, adolescentes, adultos y adultos mayores, de forma presencial y virtual.</p>
+<div class="temas" id="temas"></div>
+</div>
+<aside>
+<h3>También para empresas</h3>
+<p>Capacitaciones, escuelas de padres y procesos de salud mental organizacional para colaboradores y sus familias.</p>
+<div class="big">+10 años</div>
+<p>de trayectoria en duelo y bienestar emocional.</p>
+<p style="margin-top:18px;font-weight:700;color:var(--ink)">Han confiado en nosotros</p>
+<div class="emp"><span>Casa Luker</span><span>Coocalpro</span><span>Zagales</span><span>Nicole SAS</span><span>Alcaldía de Manizales</span></div>
+<a class="btn d" href="https://wa.me/573122812428?text=Hola%2C%20quiero%20una%20propuesta%20de%20SANA%20para%20mi%20empresa">Pedir propuesta para mi empresa</a>
+</aside>
+<div class="tres">
+<div><b>Intervención</b><span>Espacios terapéuticos individuales y grupales.</span></div>
+<div><b>Formación</b><span>Grupos vivenciales para comprender las pérdidas y aprender a cuidarse.</span></div>
+<div><b>Integración</b><span>Redes de apoyo y actividades que dan sentido de vida.</span></div>
+</div>
+<div class="acts sacts"><a class="btn p" href="https://wa.me/573122812428?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20Programa%20SANA">Escribir a SANA por WhatsApp</a><a href="https://www.instagram.com/programa_sana_de_duelos" style="font-weight:700;color:var(--ink);padding:14px 8px">Ver SANA en Instagram →</a></div>
+</div>
+</section>
+
+<section id="preguntas">
+<div class="w">
+<div style="text-align:center;max-width:720px;margin:0 auto">
+<p class="kick">Te escuchamos</p>
+<h2>Preguntas frecuentes</h2>
+<p class="lead" style="margin:14px auto 0">Lo que los pacientes y sus familias nos preguntan con más frecuencia.</p>
+</div>
+<div class="fq">
+<div class="l">
+<label for="fbus" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar en preguntas frecuentes</label>
+<input type="search" id="fbus" placeholder="Busca tu pregunta…" autocomplete="off">
+<div role="tablist" aria-label="Temas" id="fcats" style="display:flex;flex-direction:column;gap:8px"></div>
+<div class="ayuda"><b>¿No encuentras tu respuesta?</b><p>Escríbenos tu pregunta y nuestro equipo te orienta.</p><button type="button" class="btn d" data-pqrsf="pregunta" style="min-height:44px;border:0;cursor:pointer">Escríbenos</button></div>
+</div>
+<div class="r"><h3 id="ftit"></h3><div id="flist" style="display:flex;flex-direction:column;gap:12px"></div></div>
+</div>
+</div>
+</section>
+
+<section id="sedes" style="padding-top:40px">
+<div class="w">
+<p class="kick">Dónde estamos</p>
+<h2>Tres sedes en el Eje Cafetero.</h2>
+<div class="sedes" id="lsedes"></div>
+<div class="hor"><b>Horario de atención</b><span>Lunes, miércoles y jueves: 8:00 a 12:00 y 2:00 a 6:00</span><span>Martes y viernes: 7:00 a 12:00 y 2:00 a 6:00</span></div>
+</div>
+</section>
+
+<section class="cto cv" id="contacto">
+<div class="w">
+<div class="tx">
+<p class="kick">Da el primer paso</p>
+<h2>Agenda tu valoración.</h2>
+<p class="lead" style="margin-top:16px">Déjanos tus datos y te respondemos por WhatsApp desde la sede que elijas. Te orientamos sobre el ingreso, los requisitos de tu asegurador y los documentos que necesitas.</p>
+<div class="canales">
+<a href="https://wa.me/573128552589"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></span><span><b>Manizales · Agendamiento</b><small>+57 312 855 2589</small></span></a>
+<a href="https://wa.me/573052896394"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span><span><b>Armenia · Agendamiento</b><small>+57 305 289 6394</small></span></a>
+<a href="https://wa.me/573122812428"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span><span><b>Programa SANA · particulares</b><small>+57 312 281 2428</small></span></a>
+<button type="button" id="pqrsf" class="pq" data-pqrsf=""><span class="i m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 7l8 6 8-6"/></svg></span><span><b>PQRSF · Atención al usuario (SIAU)</b><small>Radica una petición, queja, reclamo, sugerencia o felicitación, o haznos una pregunta. Recibes un número de radicado.</small><em>Abrir el formulario →</em></span></button>
+</div>
+</div>
+<form id="fcita" novalidate>
+<h3>Solicitar valoración</h3>
+<div class="two">
+<label>Nombre completo<input id="f-nombre" name="nombre" autocomplete="name" required></label>
+<label>Celular<input id="f-cel" name="cel" type="tel" inputmode="tel" autocomplete="tel" required></label>
+</div>
+<div class="two">
+<label>¿Qué buscas?<select id="f-serv" name="serv">
+<option>Valoración inicial (Ambulatorio u Hospital Día)</option>
+<option>Programa SANA (particular)</option>
+<option>Información para mi empresa</option>
+<option>Otra consulta</option>
+</select></label>
+<label>Sede<select id="f-sede" name="sede">
+<option value="manizales">Manizales</option>
+<option value="armenia">Armenia</option>
+</select></label>
+</div>
+<div class="two">
+<label>Asegurador<select id="f-aseg" name="aseg"><option>SURA</option><option>Sanitas</option><option>FOMAG</option><option>Particular</option><option>Otro</option></select></label>
+<label>La atención es para<select id="f-para" name="para"><option>Mí</option><option>Un familiar</option></select></label>
+</div>
+<label>Cuéntanos brevemente (opcional)<textarea id="f-msg" name="msg"></textarea></label>
+<label class="chk"><input type="checkbox" id="f-ok" required><span>Autorizo el tratamiento de mis datos según la <button type="button" class="lk" data-open="dlg-datos" style="background:none;border:0;padding:0;font:inherit;color:var(--fu);text-decoration:underline;cursor:pointer">política de tratamiento de datos</button> de Mediccol IPS.</span></label>
+<button class="btn p" type="submit">Enviar por WhatsApp</button>
+<p class="msg" id="fmsg">Se abrirá WhatsApp con tu mensaje listo para la sede elegida.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="w">
+<div class="g">
+<div><img class="flc" src="img/logo.png" alt="Mediccol IPS"><img class="flb" src="img/logo-blanco.png" alt="Mediccol IPS"><p style="margin:0">Salud mental y adicciones, con un modelo humanizado y transdisciplinario. Manizales y Armenia.</p></div>
+<div><h4>Navega</h4><a href="#servicios">Servicios</a><a href="#modelo">Modelo SMATH</a><a href="#sana">Programa SANA</a><a href="#preguntas">Preguntas frecuentes</a><a href="#sedes">Sedes</a></div>
+<div><h4>Contacto</h4><a href="https://wa.me/573128552589">Manizales: +57 312 855 2589</a><a href="https://wa.me/573052896394">Armenia: +57 305 289 6394</a><a href="https://wa.me/573122812428">SANA: +57 312 281 2428</a><a href="mailto:contacto@mediccolips.com">contacto@mediccolips.com</a><a href="https://www.instagram.com/mediccolips/">Instagram @mediccolips</a></div>
+<div><h4>Información legal</h4><button class="lk" data-open="dlg-derechos">Derechos y deberes de los usuarios</button><button class="lk" data-open="dlg-datos">Política de tratamiento de datos</button><a href="#pqrsf" data-pqrsf="">PQRSF</a><p style="margin:8px 0 0;font-size:13px">Habilitación: Guayacanes 170010214801 · Palmas 170010214804 · Armenia 630010213801</p></div>
+</div>
+<div class="legal"><span>© 2026 Mediccol IPS S.A.S. · NIT 900476271-7</span><span>Diseño y desarrollo: MetNet</span></div>
+</div>
+</footer>
+
+<a class="wa" href="https://wa.me/573128552589" aria-label="Escribir por WhatsApp a Mediccol"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
+
+<dialog id="dlg-pqrsf" aria-labelledby="dp-t"><div class="hd"><h3 id="dp-t">PQRSF y preguntas</h3><button class="x" type="button" data-close aria-label="Cerrar">×</button></div><div class="bd">
+<form id="fpq" class="fpq" novalidate>
+<p class="pqi">Cuéntanos tu caso. Al enviarlo te damos un número de radicado y el equipo de Atención al Usuario (SIAU) te responde.</p>
+<fieldset class="pqt"><legend>¿Qué quieres hacer?</legend>
+<label><input type="radio" name="tipo" value="peticion" required><span>Petición</span></label>
+<label><input type="radio" name="tipo" value="queja"><span>Queja</span></label>
+<label><input type="radio" name="tipo" value="reclamo"><span>Reclamo</span></label>
+<label><input type="radio" name="tipo" value="sugerencia"><span>Sugerencia</span></label>
+<label><input type="radio" name="tipo" value="felicitacion"><span>Felicitación</span></label>
+<label><input type="radio" name="tipo" value="pregunta"><span>Pregunta general</span></label>
+</fieldset>
+<div class="two">
+<label>Nombre completo<input id="pq-nombre" name="nombre" autocomplete="name" required maxlength="120"></label>
+<label>¿Quién escribe?<select name="relacion"><option>Usuario o paciente</option><option>Familiar o acudiente</option><option>Otra persona</option></select></label>
+</div>
+<div class="two">
+<label>Tipo de documento<select name="doc_tipo"><option value="CC">Cédula</option><option value="TI">Tarjeta de identidad</option><option value="CE">Cédula de extranjería</option><option value="PA">Pasaporte</option><option value="">Prefiero no decirlo</option></select></label>
+<label>Número de documento<input name="documento" inputmode="numeric" maxlength="30"></label>
+</div>
+<div class="two">
+<label>Correo<input type="email" name="correo" autocomplete="email" maxlength="160"></label>
+<label>Celular<input type="tel" name="telefono" autocomplete="tel" maxlength="40"></label>
+</div>
+<label>Sede<select name="sede"><option>Manizales · Palmas</option><option>Manizales · Guayacanes</option><option>Armenia</option><option>No aplica</option></select></label>
+<label>Tu mensaje<textarea name="mensaje" required maxlength="5000" rows="5" placeholder="Describe tu solicitud o tu pregunta"></textarea></label>
+<label class="hpot" aria-hidden="true">Web<input name="web" tabindex="-1" autocomplete="off"></label>
+<label class="chk"><input type="checkbox" name="autoriza" value="1" required><span>Autorizo el tratamiento de mis datos según la <button type="button" class="lk" data-open="dlg-datos" style="background:none;border:0;padding:0;font:inherit;color:var(--fu);text-decoration:underline;cursor:pointer">política de tratamiento de datos</button> de Mediccol IPS.</span></label>
+<p class="msg" id="pq-msg" role="status"></p>
+<button class="btn p" type="submit" id="pq-btn">Enviar solicitud</button>
+<p class="msg">Te enviaremos el número de radicado a tu correo. Déjanos al menos un correo o un celular.</p>
+</form>
+<div id="pq-ok" class="pqok" hidden><div class="ic">✓</div><h4>¡Recibimos tu solicitud!</h4><p>Tu número de radicado es</p><p class="rad" id="pq-rad"></p><p>Guárdalo para hacer seguimiento. Si dejaste correo, te llegará una copia.</p><button class="btn d" type="button" data-close-pq style="border:0;cursor:pointer">Cerrar</button></div>
+</div></dialog>
+<dialog id="dlg-derechos" aria-labelledby="dd-t"><div class="hd"><h3 id="dd-t">Derechos y deberes de los usuarios</h3><button class="x" type="button" data-close aria-label="Cerrar">×</button></div><div class="bd">{{DERECHOS}}</div></dialog>
+<dialog id="dlg-datos" aria-labelledby="dt-t"><div class="hd"><h3 id="dt-t">Política de tratamiento de datos</h3><button class="x" type="button" data-close aria-label="Cerrar">×</button></div><div class="bd">{{DATOS}}</div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const heart='<svg width="22" height="22" viewBox="0 0 24 24" fill="#32BCE1" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>';
+
+// cinta
+const cinta=['Salud mental','Adicciones','Familia','Hospital Día','Programa SANA','Prevención de recaída','Transformación humana'];
+$('cinta').innerHTML=[...cinta,...cinta].map(t=>`<span>${t}${heart}</span>`).join('');
+
+// menú
+const bg=$('burger'),mm=$('mmenu');
+bg.addEventListener('click',()=>{const o=mm.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList.remove('open');bg.setAttribute('aria-expanded','false')}));
+const navA=[...document.querySelectorAll('nav.m a')];
+const onScroll=()=>{let act='';navA.forEach(a=>{const el=document.querySelector(a.getAttribute('href'));if(el&&el.getBoundingClientRect().top<160)act=a.getAttribute('href')});navA.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===act))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// niveles SMATH
+const NIV=[
+{id:'bajo',t:'Riesgo bajo',m:'3',p:'Programa Ambulatorio',sm:'Persona consciente, sin alteraciones mentales significativas, con rasgos de personalidad de riesgo o síntomas de inicio de una patología mental.',ad:'Consumo en etapa de uso, con posible dependencia psicológica y sin síntomas físicos ni psicológicos de riesgo para su vida o la de otros.'},
+{id:'medio',t:'Riesgo medio',m:'6',p:'Programa Ambulatorio',sm:'Síntomas de patología mental moderada, con pérdida de funcionalidad en lo psicológico, social, familiar, educativo o laboral.',ad:'Consumo en etapa de abuso, con síntomas de trastorno dual, alteraciones mentales moderadas asociadas y dependencia a la sustancia, sin riesgo para su vida o la de otros.'},
+{id:'alto',t:'Riesgo alto',m:'8',p:'Programa Ambulatorio',sm:'Patología recurrente grave, descompensación o alteraciones psicóticas. Quien requiere hospitalización regresa al programa una vez estabilizado.',ad:'Consumo crónico de una o varias sustancias, con alteraciones psicóticas de base, inducidas o asociadas. Si requiere desintoxicación, regresa al programa para su intervención.'},
+{id:'hd',t:'Hospital Día',m:'8',p:'Internación parcial',sm:'Patología dual: consumo crónico con trastornos mentales o alteraciones psicóticas de base, inducidas o asociadas.',ad:'Dependencia física o psicológica crónica a una o varias sustancias, riesgo para sí mismo o de sobredosis, o dificultad para manejar su medicación.'}];
+let cur='bajo';
+const drawNiv=()=>{
+$('tabs').innerHTML=NIV.map(n=>`<button type="button" role="tab" class="tab" id="t-${n.id}" aria-selected="${n.id===cur}" aria-controls="panel"><span>${n.t}</span><small>${n.m} meses</small></button>`).join('');
+const n=NIV.find(x=>x.id===cur);
+$('panel').setAttribute('aria-labelledby','t-'+n.id);
+$('panel').innerHTML=`<p class="kick" style="margin:0">${n.p}</p><div class="dur"><b>${n.m} meses</b><span>de acompañamiento · ${n.t.toLowerCase()}</span></div>
+<div class="crit"><div><h4>En salud mental</h4><p>${n.sm}</p></div><div><h4>En adicciones</h4><p>${n.ad}</p></div></div>
+<p class="nota">La frecuencia de las atenciones se acuerda con la coordinación según cada caso. Al terminar, sigues 12 meses en prevención de recaída.</p>`;
+$('tabs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{cur=b.id.slice(2);drawNiv();$('t-'+cur).focus()}));
+};
+drawNiv();
+$('tabs').addEventListener('keydown',e=>{if(!/Arrow(Up|Down|Left|Right)/.test(e.key))return;e.preventDefault();const i=NIV.findIndex(x=>x.id===cur),d=/Down|Right/.test(e.key)?1:-1;cur=NIV[(i+d+NIV.length)%NIV.length].id;drawNiv();$('t-'+cur).focus()});
+
+// equipo y temas
+$('equipo').innerHTML=['Psiquiatría','Medicina general','Psicología','Terapia de familia','Trabajo social','Enfermería'].map(t=>`<span>${t}</span>`).join('');
+$('temas').innerHTML=['Procesos de duelo','Ansiedad y estrés','Regulación emocional','Crisis vitales','Autoestima y relaciones','Agotamiento emocional','Adaptación a cambios','Escuelas de padres'].map(t=>`<span>${t}</span>`).join('');
+
+// sedes
+const SEDES=[
+{c:'Manizales',n:'Sede Palmas',d:'Calle 58 # 24-41',h:'170010214804',wa:'573128552589',q:'Calle 58 # 24-41, Manizales, Caldas'},
+{c:'Manizales',n:'Sede Guayacanes',d:'Calle 65A # 23B-115',h:'170010214801',wa:'573128552589',q:'Calle 65A # 23B-115, Manizales, Caldas'},
+{c:'Armenia',n:'Sede Armenia',d:'Calle 1 Norte # 14-37',h:'630010213801',wa:'573052896394',q:'Calle 1 Norte # 14-37, Armenia, Quindío'}];
+const mapa=(i)=>`<svg class="bgm" viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="190" fill="currentColor" opacity="0"/>
+<g stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round" opacity=".95"><path d="M-10 ${60+i*12} C120 ${40+i*10} 240 ${120-i*8} 410 ${90+i*6}"/><path d="M${120+i*40} -10 L${150+i*30} 200"/></g>
+<g stroke="#fff" stroke-width="6" fill="none" opacity=".7"><path d="M-10 150 L410 ${130+i*10}"/><path d="M${280-i*30} -10 L${300-i*20} 200"/><path d="M40 -10 L${70+i*10} 200"/></g>
+<circle cx="${330-i*60}" cy="40" r="26" fill="#32BCE1" opacity=".35"/><rect x="${20+i*30}" y="104" width="64" height="34" rx="8" fill="#32BCE1" opacity=".25"/></svg>
+<svg class="pin" width="44" height="56" viewBox="0 0 44 56" aria-hidden="true"><path d="M22 2C11 2 2 11 2 22c0 15 20 32 20 32s20-17 20-32C42 11 33 2 22 2z" fill="#B0105F" stroke="#fff" stroke-width="3"/><circle cx="22" cy="22" r="7" fill="#fff"/></svg>`;
+$('lsedes').innerHTML=SEDES.map((s,i)=>`<article class="sede"><div class="mapa">${mapa(i)}<iframe src="https://maps.google.com/maps?q=${encodeURIComponent(s.q)}&z=16&hl=es&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de ${s.n}, ${s.d}" allowfullscreen></iframe></div><div class="in"><span class="ciu">${s.c}</span><h3>${s.n}</h3><span class="dir">${s.d}</span><span class="hab">Código de habilitación ${s.h}</span>
+<div class="bt"><a class="btn p" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.q)}">Cómo llegar</a><a class="btn l" href="https://wa.me/${s.wa}">WhatsApp</a></div></div></article>`).join('');
+
+// FAQ
+const FAQ=[
+{id:'g',l:'Sobre Mediccol',i:[
+['¿Qué es MEDICCOL IPS?','MEDICCOL IPS es una institución prestadora de servicios de salud enfocada en la atención integral en salud mental y el abordaje de problemáticas relacionadas con el consumo de sustancias psicoactivas, mediante un modelo de atención humanizado y transdisciplinario.'],
+['¿Qué servicios ofrece MEDICCOL IPS?','Contamos con el Programa Ambulatorio y Hospital Día, en los cuales se brindan servicios de psiquiatría, psicología, trabajo social, terapia familiar, medicina general y enfermería, orientados al acompañamiento integral de nuestros usuarios. También contamos con el Programa SANA para particulares.'],
+['¿En qué ciudades tiene presencia MEDICCOL IPS?','MEDICCOL cuenta con sedes de atención en Manizales y Armenia. Puedes consultar nuestras sedes, direcciones y canales de contacto en esta página.'],
+['¿MEDICCOL atiende únicamente a personas con problemas de consumo de sustancias?','No. Nuestra atención está dirigida a personas que requieren acompañamiento en salud mental, incluyendo diferentes situaciones emocionales, psicológicas y psiquiátricas, así como problemáticas relacionadas con el consumo de sustancias psicoactivas.']]},
+{id:'a',l:'Acceso y citas',i:[
+['¿Cómo puedo acceder a los servicios de MEDICCOL IPS?','Puedes comunicarte con nuestros canales institucionales de atención para recibir orientación sobre el proceso de ingreso, la disponibilidad de servicios y los requisitos de acceso, de acuerdo con tu asegurador y las condiciones de atención.'],
+['¿Necesito autorización para recibir atención?','Los requisitos dependen del asegurador, el servicio solicitado y las condiciones de contratación. Nuestro equipo puede orientarte sobre los documentos y autorizaciones necesarios.'],
+['¿Cómo puedo solicitar, confirmar o cancelar una cita?','Puedes realizar estos trámites a través de nuestros canales institucionales de atención. Te recomendamos informar oportunamente cuando no puedas asistir, para facilitar la reorganización de la agenda.'],
+['¿Qué documentos debo presentar para mi primera consulta?','Generalmente se solicita el documento de identidad, la orden médica cuando corresponda y los documentos relacionados con el proceso de atención. Los requisitos específicos te los informamos al momento de programar la cita.'],
+['¿Puedo asistir a una consulta acompañado de un familiar?','Sí. La participación de familiares o personas significativas puede ser importante para el proceso de atención, siempre respetando la autonomía, la confidencialidad y la voluntad del usuario, así como las condiciones clínicas de cada caso.']]},
+{id:'p',l:'Programas de atención',i:[
+['¿Qué es el Programa Ambulatorio?','Es una modalidad de atención que permite al usuario recibir acompañamiento por parte del equipo interdisciplinario sin requerir hospitalización, mediante consultas, intervenciones individuales y grupales, y seguimiento de acuerdo con sus necesidades.'],
+['¿Qué es el Programa Hospital Día?','Es una modalidad de atención que ofrece un acompañamiento terapéutico estructurado durante la jornada establecida por la institución, con intervención interdisciplinaria y actividades orientadas al fortalecimiento de habilidades, el bienestar y la recuperación, mediante consultas, intervenciones individuales y grupales, y seguimiento de acuerdo con sus necesidades.'],
+['¿Cuál es la diferencia entre el Programa Ambulatorio y Hospital Día?','El Programa Ambulatorio se desarrolla mediante consultas individuales y grupales y seguimientos programados, mientras que Hospital Día contempla una mayor intensidad de acompañamiento terapéutico durante la jornada, según la valoración y el plan de atención individual.'],
+['¿Cómo se determina qué programa necesita un usuario?','La definición del programa se realiza a partir de la valoración inicial por parte del equipo asistencial, teniendo en cuenta las necesidades individuales y las condiciones clínicas de cada persona.'],
+['¿La familia puede participar en el proceso terapéutico?','Sí. La participación familiar es un componente importante del acompañamiento integral. A través de intervenciones y espacios de orientación se busca fortalecer las redes de apoyo y promover entornos favorables para el bienestar del usuario.']]},
+{id:'s',l:'Programa SANA',i:[
+['¿Qué es el Programa SANA?','Es una iniciativa institucional de Mediccol IPS que integra acompañamiento clínico, intervención emocional y procesos terapéuticos orientados al bienestar psicológico de las personas, sus vínculos y sus contextos.'],
+['¿A quién está dirigido?','A niños, niñas, adolescentes, adultos y adultos mayores que buscan acompañamiento de forma particular, y a empresas e instituciones que quieren cuidar la salud mental de sus colaboradores.'],
+['¿Qué temas acompañan?','Procesos de duelo, ansiedad y estrés, regulación emocional, crisis vitales, autoestima y relaciones, agotamiento emocional y adaptación a cambios, entre otros.'],
+['¿La atención puede ser virtual?','Sí. Desarrollamos procesos en modalidad presencial y virtual.'],
+['¿Cómo agendo en SANA?','Escríbenos al WhatsApp del Programa SANA, +57 312 281 2428, y te orientamos sobre la valoración inicial.']]},
+{id:'d',l:'Derechos de los usuarios',i:[
+['¿Cuáles son mis derechos como usuario de MEDICCOL IPS?','Tienes derecho a recibir atención digna, respetuosa, oportuna y segura; a conocer la información relacionada con tu atención; a la confidencialidad de tus datos y de tu historia clínica; y a participar en las decisiones sobre tu proceso de atención.'],
+['¿Cómo puedo presentar una petición, queja, reclamo, sugerencia o felicitación?','Puedes hacerlo a través de nuestros canales de Atención al Usuario (SIAU), con el formulario de PQRSF de esta página (sección Contacto), donde recibirás orientación sobre el proceso de radicación y el seguimiento de tu solicitud.'],
+['¿MEDICCOL garantiza la confidencialidad de la información de sus usuarios?','Sí. MEDICCOL protege la información personal y clínica de sus usuarios, de conformidad con las disposiciones legales vigentes y las políticas institucionales de tratamiento de datos personales y confidencialidad.'],
+['¿Puedo solicitar una copia de mi historia clínica?','Sí. Puedes solicitarla mediante los canales institucionales establecidos, cumpliendo los requisitos de identificación y verificación correspondientes, de acuerdo con la normatividad vigente.']]}];
+let fc='g';
+const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const drawFaq=()=>{
+const q=norm($('fbus').value.trim());
+$('fcats').innerHTML=FAQ.map(c=>`<button type="button" role="tab" class="tab" data-c="${c.id}" aria-selected="${!q&&c.id===fc}"><span>${c.l}</span><small>${c.i.length}</small></button>`).join('');
+$('fcats').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{fc=b.dataset.c;$('fbus').value='';drawFaq()}));
+let list=[];
+if(q){FAQ.forEach(c=>c.i.forEach(x=>{if(norm(x[0]+' '+x[1]).includes(q))list.push([c.l,...x])}))}
+else{const c=FAQ.find(k=>k.id===fc);list=c.i.map(x=>['',...x])}
+$('ftit').textContent=q?(list.length+(list.length===1?' resultado':' resultados')):FAQ.find(k=>k.id===fc).l;
+$('flist').innerHTML=list.length?list.map((x,i)=>`<details${!q&&i===0?' open':''}><summary><span>${x[0]?`<small>${esc(x[0])}</small>`:''}${esc(x[1])}</span></summary><p>${esc(x[2])}</p></details>`).join(''):'<details open><summary>No encontramos esa pregunta</summary><p>Prueba con otra palabra o escríbenos desde el formulario de contacto.</p></details>';
+};
+$('fbus').addEventListener('input',drawFaq);drawFaq();
+
+// diálogos
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=$(b.dataset.open);if(d.showModal)d.showModal();else d.setAttribute('open','')}));
+document.querySelectorAll('dialog').forEach(d=>{d.querySelector('[data-close]').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})});
+
+// formulario
+const serv=$('f-serv'),sede=$('f-sede');
+serv.addEventListener('change',()=>{sede.disabled=serv.selectedIndex===1});
+$('fcita').addEventListener('submit',e=>{
+e.preventDefault();
+const n=$('f-nombre').value.trim(),c=$('f-cel').value.trim(),m=$('fmsg');
+if(!n||!c||!$('f-ok').checked){m.textContent='Escribe tu nombre y tu celular, y acepta la política de datos para continuar.';m.className='msg err';return}
+const sana=serv.selectedIndex===1;
+const num=sana?'573122812428':(sede.value==='armenia'?'573052896394':'573128552589');
+const txt=`Hola, soy ${n}. Quiero: ${serv.value}.${sana?'':' Sede: '+sede.options[sede.selectedIndex].text+'.'} Asegurador: ${$('f-aseg').value}. La atención es para: ${$('f-para').value.toLowerCase()}. Celular: ${c}.${$('f-msg').value.trim()?' Mensaje: '+$('f-msg').value.trim():''}`;
+const url='https://wa.me/'+num+'?text='+encodeURIComponent(txt);
+m.className='msg';m.innerHTML='Listo. Si WhatsApp no se abrió, <a href="'+url+'">toca aquí para enviar tu mensaje</a>.';
+const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script>
+(function(){var v=document.getElementById('vfam');if(v&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}})();
+</script>
+<script>
+(function(){var v=document.getElementById('hvid'),b=document.getElementById('vplay'),h=document.querySelector('.fixhead');
+function set(p){b.classList.toggle('off',!p);b.setAttribute('aria-label',p?'Pausar video':'Reproducir video')}
+if(v&&b){if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();set(false)}
+b.addEventListener('click',function(){if(v.paused){v.play();set(true)}else{v.pause();set(false)}});
+v.addEventListener('play',function(){set(true)});v.addEventListener('pause',function(){set(false)})}
+if(h){var f=function(){h.classList.toggle('sc',scrollY>10)};addEventListener('scroll',f,{passive:true});f()}})();
+</script>
+<script>
+(function(){
+const d=document.getElementById('dlg-pqrsf'),f=document.getElementById('fpq'),ok=document.getElementById('pq-ok'),msg=document.getElementById('pq-msg'),btn=document.getElementById('pq-btn');
+if(!d||!f)return;
+function abrir(tipo){f.hidden=false;ok.hidden=true;msg.textContent='';msg.className='msg';
+ if(tipo){const r=f.querySelector('input[name=tipo][value="'+tipo+'"]');if(r)r.checked=true}
+ document.getElementById('dp-t').textContent=tipo==='pregunta'?'Escríbenos tu pregunta':'PQRSF y preguntas';
+ if(d.showModal)d.showModal();else d.setAttribute('open','')}
+document.querySelectorAll('[data-pqrsf]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();abrir(b.dataset.pqrsf)}));
+d.querySelector('[data-close-pq]').addEventListener('click',()=>d.close());
+f.addEventListener('submit',async e=>{e.preventDefault();
+ const o=Object.fromEntries(new FormData(f).entries());
+ const err=t=>{msg.textContent=t;msg.className='msg err'};
+ if(!o.tipo)return err('Elige qué quieres hacer: petición, queja, reclamo, sugerencia, felicitación o pregunta.');
+ if(!o.nombre||!o.nombre.trim())return err('Escribe tu nombre completo.');
+ if(!(o.correo||'').trim()&&!(o.telefono||'').trim())return err('Déjanos un correo o un celular para responderte.');
+ if(o.correo&&!f.correo.checkValidity())return err('Revisa el correo, parece que tiene un error.');
+ if(!o.mensaje||!o.mensaje.trim())return err('Escribe tu mensaje.');
+ if(!o.autoriza)return err('Para enviar debes autorizar el tratamiento de tus datos.');
+ btn.disabled=true;btn.textContent='Enviando…';msg.textContent='';msg.className='msg';
+ try{const r=await fetch('api/pqrsf.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(o)});
+  let j=null;try{j=await r.json()}catch(x){}
+  if(!j){err('Esta es una versión de prueba de la página: el envío de PQRSF se activa cuando quede publicada en su hosting.');}
+  else if(!j.ok){err(j.error||'No pudimos enviar tu solicitud. Intenta de nuevo.');}
+  else{document.getElementById('pq-rad').textContent=j.radicado||'';f.reset();f.hidden=true;ok.hidden=false;
+   if(window.gtag)gtag('event','pqrsf_enviada',{tipo:o.tipo});}
+ }catch(x){err('Esta es una versión de prueba de la página: el envío de PQRSF se activa cuando quede publicada en su hosting.');}
+ finally{btn.disabled=false;btn.textContent='Enviar solicitud'}});
+})();
+</script>
+</body>
+</html>

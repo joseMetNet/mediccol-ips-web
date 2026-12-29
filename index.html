@@ -276,7 +276,9 @@ summary small{display:block;font:700 12px 'Open Sans',sans-serif;color:var(--fu)
 .cto h2{color:var(--ink)}
 .cto .lead{color:var(--soft)}
 .canales{display:grid;gap:12px;margin-top:28px}
-.canales a,.canales div{display:flex;gap:14px;align-items:center;color:var(--ink);text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 20px rgba(42,42,48,.06);padding:14px 18px}
+.canales button.pq{font:inherit;text-align:left;cursor:pointer;width:100%;border:2px solid var(--fu2)!important}
+.canales button.pq em{display:block;font-style:normal;font-weight:700;color:var(--fu);font-size:14px;margin-top:4px}
+.canales a,.canales div,.canales button{display:flex;gap:14px;align-items:center;color:var(--ink);text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 20px rgba(42,42,48,.06);padding:14px 18px}
 .canales b{display:block;font-family:Urbanist,sans-serif;font-size:17px}
 .canales small{color:var(--soft);font-size:14px}
 .canales .i{width:42px;height:42px;border-radius:12px;background:#1FB56B;display:flex;align-items:center;justify-content:center;flex:none}
@@ -314,6 +316,23 @@ section.cvb{padding-bottom:calc(80px + clamp(44px,7vw,96px))}
 /* diálogos legales */
 dialog{border:0;border-radius:28px;padding:0;max-width:760px;width:calc(100% - 32px);max-height:86vh;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(20,18,24,.6)}
+/* formulario PQRSF */
+.fpq{display:grid;gap:14px;padding:12px 0 0;box-shadow:none;background:transparent;border-radius:0}
+.fpq[hidden],.pqok[hidden]{display:none}
+.pqi{margin:0;color:var(--soft)}
+.pqt{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.pqt legend{font-weight:700;font-size:14px;margin-bottom:8px;padding:0}
+.pqt label{display:block}
+.pqt input{position:absolute;opacity:0;width:1px;height:1px}
+.pqt span{display:inline-block;padding:9px 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:700;font-size:14px;cursor:pointer}
+.pqt input:checked+span{background:var(--fu);border-color:var(--fu);color:#fff}
+.pqt input:focus-visible+span{outline:3px solid var(--ci);outline-offset:2px}
+.hpot{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pqok{text-align:center;padding:30px 10px}
+.pqok .ic{width:64px;height:64px;border-radius:50%;background:#1FB56B;color:#fff;font-size:34px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.pqok h4{font:800 26px Urbanist,sans-serif;margin:0 0 8px}
+.pqok .rad{font:800 26px ui-monospace,Menlo,Consolas,monospace;color:var(--fu);margin:4px 0 14px}
+
 dialog .hd{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 28px;border-bottom:1px solid var(--line)}
 dialog .hd h3{font-size:24px;font-weight:800}
 dialog .bd{padding:8px 28px 28px;font-size:15px}
@@ -327,7 +346,7 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 <div class="fixhead">
 <div class="top"><div class="w">
 <span>Lun · Mié · Jue 8:00 a 12:00 y 2:00 a 6:00 &nbsp;·&nbsp; Mar · Vie 7:00 a 12:00 y 2:00 a 6:00</span>
-<span><a href="#pqrsf">PQRSF</a><button class="lk" data-open="dlg-derechos" style="background:none;border:0;color:#fff;font:inherit;cursor:pointer;margin-left:18px;padding:0">Derechos y deberes</button><a href="https://www.instagram.com/mediccolips/">Instagram</a></span>
+<span><a href="#pqrsf" data-pqrsf="">PQRSF</a><button class="lk" data-open="dlg-derechos" style="background:none;border:0;color:#fff;font:inherit;cursor:pointer;margin-left:18px;padding:0">Derechos y deberes</button><a href="https://www.instagram.com/mediccolips/">Instagram</a></span>
 </div></div>
 
 <header>
@@ -523,7 +542,7 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 <label for="fbus" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar en preguntas frecuentes</label>
 <input type="search" id="fbus" placeholder="Busca tu pregunta…" autocomplete="off">
 <div role="tablist" aria-label="Temas" id="fcats" style="display:flex;flex-direction:column;gap:8px"></div>
-<div class="ayuda"><b>¿No encuentras tu respuesta?</b><p>Escríbenos y nuestro equipo te orienta.</p><a class="btn d" href="#contacto" style="min-height:44px">Escríbenos</a></div>
+<div class="ayuda"><b>¿No encuentras tu respuesta?</b><p>Escríbenos tu pregunta y nuestro equipo te orienta.</p><button type="button" class="btn d" data-pqrsf="pregunta" style="min-height:44px;border:0;cursor:pointer">Escríbenos</button></div>
 </div>
 <div class="r"><h3 id="ftit"></h3><div id="flist" style="display:flex;flex-direction:column;gap:12px"></div></div>
 </div>
@@ -542,14 +561,14 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 <section class="cto cv" id="contacto">
 <div class="w">
 <div class="tx">
-<p class="kick" style="color:#F37DBB">Da el primer paso</p>
+<p class="kick">Da el primer paso</p>
 <h2>Agenda tu valoración.</h2>
 <p class="lead" style="margin-top:16px">Déjanos tus datos y te respondemos por WhatsApp desde la sede que elijas. Te orientamos sobre el ingreso, los requisitos de tu asegurador y los documentos que necesitas.</p>
 <div class="canales">
 <a href="https://wa.me/573128552589"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></span><span><b>Manizales · Agendamiento</b><small>+57 312 855 2589</small></span></a>
 <a href="https://wa.me/573052896394"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span><span><b>Armenia · Agendamiento</b><small>+57 305 289 6394</small></span></a>
 <a href="https://wa.me/573122812428"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span><span><b>Programa SANA · particulares</b><small>+57 312 281 2428</small></span></a>
-<div id="pqrsf"><span class="i m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 7l8 6 8-6"/></svg></span><span><b>PQRSF · Atención al usuario (SIAU)</b><small>Peticiones, quejas, reclamos, sugerencias y felicitaciones. Escríbenos al WhatsApp de tu sede y te damos respuesta.</small></span></div>
+<button type="button" id="pqrsf" class="pq" data-pqrsf=""><span class="i m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 7l8 6 8-6"/></svg></span><span><b>PQRSF · Atención al usuario (SIAU)</b><small>Radica una petición, queja, reclamo, sugerencia o felicitación, o haznos una pregunta. Recibes un número de radicado.</small><em>Abrir el formulario →</em></span></button>
 </div>
 </div>
 <form id="fcita" novalidate>
@@ -589,7 +608,7 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 <div><img class="flc" src="img/logo.png" alt="Mediccol IPS"><img class="flb" src="img/logo-blanco.png" alt="Mediccol IPS"><p style="margin:0">Salud mental y adicciones, con un modelo humanizado y transdisciplinario. Manizales y Armenia.</p></div>
 <div><h4>Navega</h4><a href="#servicios">Servicios</a><a href="#modelo">Modelo SMATH</a><a href="#sana">Programa SANA</a><a href="#preguntas">Preguntas frecuentes</a><a href="#sedes">Sedes</a></div>
 <div><h4>Contacto</h4><a href="https://wa.me/573128552589">Manizales: +57 312 855 2589</a><a href="https://wa.me/573052896394">Armenia: +57 305 289 6394</a><a href="https://wa.me/573122812428">SANA: +57 312 281 2428</a><a href="mailto:contacto@mediccolips.com">contacto@mediccolips.com</a><a href="https://www.instagram.com/mediccolips/">Instagram @mediccolips</a></div>
-<div><h4>Información legal</h4><button class="lk" data-open="dlg-derechos">Derechos y deberes de los usuarios</button><button class="lk" data-open="dlg-datos">Política de tratamiento de datos</button><a href="#pqrsf">PQRSF</a><p style="margin:8px 0 0;font-size:13px">Habilitación: Guayacanes 170010214801 · Palmas 170010214804 · Armenia 630010213801</p></div>
+<div><h4>Información legal</h4><button class="lk" data-open="dlg-derechos">Derechos y deberes de los usuarios</button><button class="lk" data-open="dlg-datos">Política de tratamiento de datos</button><a href="#pqrsf" data-pqrsf="">PQRSF</a><p style="margin:8px 0 0;font-size:13px">Habilitación: Guayacanes 170010214801 · Palmas 170010214804 · Armenia 630010213801</p></div>
 </div>
 <div class="legal"><span>© 2026 Mediccol IPS S.A.S. · NIT 900476271-7</span><span>Diseño y desarrollo: MetNet</span></div>
 </div>
@@ -597,6 +616,39 @@ dialog .bd p{margin:0 0 10px;color:var(--soft)}
 
 <a class="wa" href="https://wa.me/573128552589" aria-label="Escribir por WhatsApp a Mediccol"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
 
+<dialog id="dlg-pqrsf" aria-labelledby="dp-t"><div class="hd"><h3 id="dp-t">PQRSF y preguntas</h3><button class="x" type="button" data-close aria-label="Cerrar">×</button></div><div class="bd">
+<form id="fpq" class="fpq" novalidate>
+<p class="pqi">Cuéntanos tu caso. Al enviarlo te damos un número de radicado y el equipo de Atención al Usuario (SIAU) te responde.</p>
+<fieldset class="pqt"><legend>¿Qué quieres hacer?</legend>
+<label><input type="radio" name="tipo" value="peticion" required><span>Petición</span></label>
+<label><input type="radio" name="tipo" value="queja"><span>Queja</span></label>
+<label><input type="radio" name="tipo" value="reclamo"><span>Reclamo</span></label>
+<label><input type="radio" name="tipo" value="sugerencia"><span>Sugerencia</span></label>
+<label><input type="radio" name="tipo" value="felicitacion"><span>Felicitación</span></label>
+<label><input type="radio" name="tipo" value="pregunta"><span>Pregunta general</span></label>
+</fieldset>
+<div class="two">
+<label>Nombre completo<input id="pq-nombre" name="nombre" autocomplete="name" required maxlength="120"></label>
+<label>¿Quién escribe?<select name="relacion"><option>Usuario o paciente</option><option>Familiar o acudiente</option><option>Otra persona</option></select></label>
+</div>
+<div class="two">
+<label>Tipo de documento<select name="doc_tipo"><option value="CC">Cédula</option><option value="TI">Tarjeta de identidad</option><option value="CE">Cédula de extranjería</option><option value="PA">Pasaporte</option><option value="">Prefiero no decirlo</option></select></label>
+<label>Número de documento<input name="documento" inputmode="numeric" maxlength="30"></label>
+</div>
+<div class="two">
+<label>Correo<input type="email" name="correo" autocomplete="email" maxlength="160"></label>
+<label>Celular<input type="tel" name="telefono" autocomplete="tel" maxlength="40"></label>
+</div>
+<label>Sede<select name="sede"><option>Manizales · Palmas</option><option>Manizales · Guayacanes</option><option>Armenia</option><option>No aplica</option></select></label>
+<label>Tu mensaje<textarea name="mensaje" required maxlength="5000" rows="5" placeholder="Describe tu solicitud o tu pregunta"></textarea></label>
+<label class="hpot" aria-hidden="true">Web<input name="web" tabindex="-1" autocomplete="off"></label>
+<label class="chk"><input type="checkbox" name="autoriza" value="1" required><span>Autorizo el tratamiento de mis datos según la <button type="button" class="lk" data-open="dlg-datos" style="background:none;border:0;padding:0;font:inherit;color:var(--fu);text-decoration:underline;cursor:pointer">política de tratamiento de datos</button> de Mediccol IPS.</span></label>
+<p class="msg" id="pq-msg" role="status"></p>
+<button class="btn p" type="submit" id="pq-btn">Enviar solicitud</button>
+<p class="msg">Te enviaremos el número de radicado a tu correo. Déjanos al menos un correo o un celular.</p>
+</form>
+<div id="pq-ok" class="pqok" hidden><div class="ic">✓</div><h4>¡Recibimos tu solicitud!</h4><p>Tu número de radicado es</p><p class="rad" id="pq-rad"></p><p>Guárdalo para hacer seguimiento. Si dejaste correo, te llegará una copia.</p><button class="btn d" type="button" data-close-pq style="border:0;cursor:pointer">Cerrar</button></div>
+</div></dialog>
 <dialog id="dlg-derechos" aria-labelledby="dd-t"><div class="hd"><h3 id="dd-t">Derechos y deberes de los usuarios</h3><button class="x" type="button" data-close aria-label="Cerrar">×</button></div><div class="bd"><p>MEDICCOL IPS lo invita a que conozca y haga valer sus derechos y a cumplir sus deberes.</p>
 <p>MEDICCOL IPS vela por el cumplimiento de los derechos y deberes que usted tiene como paciente.</p>
 <h4>DERECHOS DE LOS PACIENTES</h4>
@@ -887,7 +939,7 @@ const FAQ=[
 ['¿Cómo agendo en SANA?','Escríbenos al WhatsApp del Programa SANA, +57 312 281 2428, y te orientamos sobre la valoración inicial.']]},
 {id:'d',l:'Derechos de los usuarios',i:[
 ['¿Cuáles son mis derechos como usuario de MEDICCOL IPS?','Tienes derecho a recibir atención digna, respetuosa, oportuna y segura; a conocer la información relacionada con tu atención; a la confidencialidad de tus datos y de tu historia clínica; y a participar en las decisiones sobre tu proceso de atención.'],
-['¿Cómo puedo presentar una petición, queja, reclamo, sugerencia o felicitación?','Puedes hacerlo a través de nuestros canales de Atención al Usuario (SIAU), escribiendo al WhatsApp de tu sede, donde recibirás orientación sobre el proceso de radicación y el seguimiento de tu solicitud.'],
+['¿Cómo puedo presentar una petición, queja, reclamo, sugerencia o felicitación?','Puedes hacerlo a través de nuestros canales de Atención al Usuario (SIAU), con el formulario de PQRSF de esta página (sección Contacto), donde recibirás orientación sobre el proceso de radicación y el seguimiento de tu solicitud.'],
 ['¿MEDICCOL garantiza la confidencialidad de la información de sus usuarios?','Sí. MEDICCOL protege la información personal y clínica de sus usuarios, de conformidad con las disposiciones legales vigentes y las políticas institucionales de tratamiento de datos personales y confidencialidad.'],
 ['¿Puedo solicitar una copia de mi historia clínica?','Sí. Puedes solicitarla mediante los canales institucionales establecidos, cumpliendo los requisitos de identificación y verificación correspondientes, de acuerdo con la normatividad vigente.']]}];
 let fc='g';
@@ -935,6 +987,36 @@ if(v&&b){if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttr
 b.addEventListener('click',function(){if(v.paused){v.play();set(true)}else{v.pause();set(false)}});
 v.addEventListener('play',function(){set(true)});v.addEventListener('pause',function(){set(false)})}
 if(h){var f=function(){h.classList.toggle('sc',scrollY>10)};addEventListener('scroll',f,{passive:true});f()}})();
+</script>
+<script>
+(function(){
+const d=document.getElementById('dlg-pqrsf'),f=document.getElementById('fpq'),ok=document.getElementById('pq-ok'),msg=document.getElementById('pq-msg'),btn=document.getElementById('pq-btn');
+if(!d||!f)return;
+function abrir(tipo){f.hidden=false;ok.hidden=true;msg.textContent='';msg.className='msg';
+ if(tipo){const r=f.querySelector('input[name=tipo][value="'+tipo+'"]');if(r)r.checked=true}
+ document.getElementById('dp-t').textContent=tipo==='pregunta'?'Escríbenos tu pregunta':'PQRSF y preguntas';
+ if(d.showModal)d.showModal();else d.setAttribute('open','')}
+document.querySelectorAll('[data-pqrsf]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();abrir(b.dataset.pqrsf)}));
+d.querySelector('[data-close-pq]').addEventListener('click',()=>d.close());
+f.addEventListener('submit',async e=>{e.preventDefault();
+ const o=Object.fromEntries(new FormData(f).entries());
+ const err=t=>{msg.textContent=t;msg.className='msg err'};
+ if(!o.tipo)return err('Elige qué quieres hacer: petición, queja, reclamo, sugerencia, felicitación o pregunta.');
+ if(!o.nombre||!o.nombre.trim())return err('Escribe tu nombre completo.');
+ if(!(o.correo||'').trim()&&!(o.telefono||'').trim())return err('Déjanos un correo o un celular para responderte.');
+ if(o.correo&&!f.correo.checkValidity())return err('Revisa el correo, parece que tiene un error.');
+ if(!o.mensaje||!o.mensaje.trim())return err('Escribe tu mensaje.');
+ if(!o.autoriza)return err('Para enviar debes autorizar el tratamiento de tus datos.');
+ btn.disabled=true;btn.textContent='Enviando…';msg.textContent='';msg.className='msg';
+ try{const r=await fetch('api/pqrsf.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(o)});
+  let j=null;try{j=await r.json()}catch(x){}
+  if(!j){err('Esta es una versión de prueba de la página: el envío de PQRSF se activa cuando quede publicada en su hosting.');}
+  else if(!j.ok){err(j.error||'No pudimos enviar tu solicitud. Intenta de nuevo.');}
+  else{document.getElementById('pq-rad').textContent=j.radicado||'';f.reset();f.hidden=true;ok.hidden=false;
+   if(window.gtag)gtag('event','pqrsf_enviada',{tipo:o.tipo});}
+ }catch(x){err('Esta es una versión de prueba de la página: el envío de PQRSF se activa cuando quede publicada en su hosting.');}
+ finally{btn.disabled=false;btn.textContent='Enviar solicitud'}});
+})();
 </script>
 </body>
 </html>
